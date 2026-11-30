@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+node_modules/
+.pnpm-store/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+!.env.example
+var/
+*.log

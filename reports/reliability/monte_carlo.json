@@ -1,0 +1,495 @@
+{
+  "id": "566fa503-d0d1-47bc-9f81-f39d7e85704f",
+  "kind": "monte_carlo",
+  "status": "completed",
+  "created": 1795947161.96178,
+  "configuration": {
+    "steady": {
+      "feed": {
+        "flow_kmol_h": 100,
+        "benzene_fraction": 0.5,
+        "condition": "saturated-liquid",
+        "temperature_K": null
+      },
+      "column": {
+        "trays": 20,
+        "feed_stage": 10
+      },
+      "pressure": {
+        "top_kPa": 101.325,
+        "drop_per_stage_kPa": 0
+      },
+      "operating": {
+        "reflux_ratio": 2,
+        "distillate_kmol_h": 50
+      },
+      "thermodynamic_model": "ideal-raoult-column-v2"
+    },
+    "parameters": [
+      {
+        "name": "feed_benzene_fraction",
+        "distribution": "uniform",
+        "lower": 0.49,
+        "upper": 0.51,
+        "center": null,
+        "std": null,
+        "source": "Illustrative engineering sensitivity selected during development; no measured uncertainty distribution or plant calibration.",
+        "basis": "engineering_assumption"
+      },
+      {
+        "name": "feed_flow_kmol_h",
+        "distribution": "uniform",
+        "lower": 99.0,
+        "upper": 101.0,
+        "center": null,
+        "std": null,
+        "source": "Illustrative engineering sensitivity selected during development; no measured uncertainty distribution or plant calibration.",
+        "basis": "engineering_assumption"
+      }
+    ],
+    "samples": 16,
+    "seed": 42,
+    "independence_justification": "Independent input perturbations assumed for a software demonstration; correlation has not been measured.",
+    "minimum_distillate_benzene": 0.99,
+    "maximum_bottoms_benzene": 0.01
+  },
+  "result": {
+    "configuration": {
+      "steady": {
+        "feed": {
+          "flow_kmol_h": 100,
+          "benzene_fraction": 0.5,
+          "condition": "saturated-liquid",
+          "temperature_K": null
+        },
+        "column": {
+          "trays": 20,
+          "feed_stage": 10
+        },
+        "pressure": {
+          "top_kPa": 101.325,
+          "drop_per_stage_kPa": 0
+        },
+        "operating": {
+          "reflux_ratio": 2,
+          "distillate_kmol_h": 50
+        },
+        "thermodynamic_model": "ideal-raoult-column-v2"
+      },
+      "parameters": [
+        {
+          "name": "feed_benzene_fraction",
+          "distribution": "uniform",
+          "lower": 0.49,
+          "upper": 0.51,
+          "center": null,
+          "std": null,
+          "source": "Illustrative engineering sensitivity selected during development; no measured uncertainty distribution or plant calibration.",
+          "basis": "engineering_assumption"
+        },
+        {
+          "name": "feed_flow_kmol_h",
+          "distribution": "uniform",
+          "lower": 99.0,
+          "upper": 101.0,
+          "center": null,
+          "std": null,
+          "source": "Illustrative engineering sensitivity selected during development; no measured uncertainty distribution or plant calibration.",
+          "basis": "engineering_assumption"
+        }
+      ],
+      "samples": 16,
+      "seed": 42,
+      "independence_justification": "Independent input perturbations assumed for a software demonstration; correlation has not been measured.",
+      "minimum_distillate_benzene": 0.99,
+      "maximum_bottoms_benzene": 0.01
+    },
+    "environment": {
+      "application_version": "0.7.0",
+      "source_sha256": "ad69d7416c1aa6177a8e08ed1ca441e60769528d5e8d1af82e3b915fcfd0a90e",
+      "python": "3.14.10 (v3.14.10:b703b2c5e70, Oct 25 2026, 14:17:53) [Clang 21.0.0 (clang-2100.1.1.101)]",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "platform": "macOS-26.0-arm64-arm-64bit-Mach-O",
+      "random_seed": 42
+    },
+    "rows": [
+      {
+        "index": 0,
+        "inputs": {
+          "feed_benzene_fraction": 0.5054791209711192,
+          "feed_flow_kmol_h": 100.10916957403167
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1301.6619369955647,
+          "condenser_kW": -1280.7847648146455,
+          "specific_distillate_kWh_kmol": 26.033238739911294,
+          "specific_recovered_benzene_kWh_kmol": 26.11064425479406,
+          "recovery": 0.9851526667792263,
+          "distillate_benzene": 0.9970354804681408,
+          "bottoms_benzene": 0.014993683200302255
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 2.126415914211122e-15
+      },
+      {
+        "index": 1,
+        "inputs": {
+          "feed_benzene_fraction": 0.49877756879504104,
+          "feed_flow_kmol_h": 99.12763451220835
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1304.5237682535712,
+          "condenser_kW": -1283.4247376944247,
+          "specific_distillate_kWh_kmol": 26.090475365071423,
+          "specific_recovered_benzene_kWh_kmol": 26.440915418922543,
+          "recovery": 0.9978697392085066,
+          "distillate_benzene": 0.9867462964765461,
+          "bottoms_benzene": 0.002143920009089584
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 5.50645205120241e-13
+      },
+      {
+        "index": 2,
+        "inputs": {
+          "feed_benzene_fraction": 0.5071719583982277,
+          "feed_flow_kmol_h": 100.65526234398516
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1301.234506478659,
+          "condenser_kW": -1280.717216599089,
+          "specific_distillate_kWh_kmol": 26.024690129573177,
+          "specific_recovered_benzene_kWh_kmol": 26.09523458746945,
+          "recovery": 0.9767932451956425,
+          "distillate_benzene": 0.9972966536223381,
+          "bottoms_benzene": 0.023387379517159634
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 1.1857181902996672e-13
+      },
+      {
+        "index": 3,
+        "inputs": {
+          "feed_benzene_fraction": 0.5039473605811873,
+          "feed_flow_kmol_h": 100.26332879824413
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1301.8163357493436,
+          "condenser_kW": -1280.8161245869824,
+          "specific_distillate_kWh_kmol": 26.03632671498687,
+          "specific_recovered_benzene_kWh_kmol": 26.11691847067644,
+          "recovery": 0.9865077226339035,
+          "distillate_benzene": 0.9969141935416289,
+          "bottoms_benzene": 0.01356317320290612
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 3.668072361842277e-12
+      },
+      {
+        "index": 4,
+        "inputs": {
+          "feed_benzene_fraction": 0.491883546957753,
+          "feed_flow_kmol_h": 100.51617548017074
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1304.9414008083727,
+          "condenser_kW": -1283.4965427983334,
+          "specific_distillate_kWh_kmol": 26.098828016167452,
+          "specific_recovered_benzene_kWh_kmol": 26.456944008764015,
+          "recovery": 0.9975922801926399,
+          "distillate_benzene": 0.9864641966026789,
+          "bottoms_benzene": 0.002356534131194854
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 1.6018216287487144e-13
+      },
+      {
+        "index": 5,
+        "inputs": {
+          "feed_benzene_fraction": 0.5095124470327351,
+          "feed_flow_kmol_h": 99.70905193625974
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1301.2687001917216,
+          "condenser_kW": -1280.7214010821701,
+          "specific_distillate_kWh_kmol": 26.025374003834433,
+          "specific_recovered_benzene_kWh_kmol": 26.096343598445436,
+          "recovery": 0.981517250672668,
+          "distillate_benzene": 0.9972804774606343,
+          "bottoms_benzene": 0.018889500679474036
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 1.887379141862766e-15
+      },
+      {
+        "index": 6,
+        "inputs": {
+          "feed_benzene_fraction": 0.5052227940398071,
+          "feed_flow_kmol_h": 100.94139604878981
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1301.386646676476,
+          "condenser_kW": -1280.735914373004,
+          "specific_distillate_kWh_kmol": 26.02773293352952,
+          "specific_recovered_benzene_kWh_kmol": 26.1001773784814,
+          "recovery": 0.9777113215457048,
+          "distillate_benzene": 0.9972243696316175,
+          "bottoms_benzene": 0.022313398387803995
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 1.6653345369377348e-15
+      },
+      {
+        "index": 7,
+        "inputs": {
+          "feed_benzene_fraction": 0.5057212861055391,
+          "feed_flow_kmol_h": 100.78624224264439
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1301.3762973606458,
+          "condenser_kW": -1280.734352332119,
+          "specific_distillate_kWh_kmol": 26.027525947212915,
+          "specific_recovered_benzene_kWh_kmol": 26.099811764492916,
+          "recovery": 0.978257149250032,
+          "distillate_benzene": 0.9972304084821662,
+          "bottoms_benzene": 0.02182141429492024
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 7.811272312367702e-11
+      },
+      {
+        "index": 8,
+        "inputs": {
+          "feed_benzene_fraction": 0.49256227265351094,
+          "feed_flow_kmol_h": 100.55676699414752
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1304.584478736379,
+          "condenser_kW": -1283.0919805195663,
+          "specific_distillate_kWh_kmol": 26.091689574727578,
+          "specific_recovered_benzene_kWh_kmol": 26.40720183919517,
+          "recovery": 0.9974184008205039,
+          "distillate_benzene": 0.9880520372287499,
+          "bottoms_benzene": 0.002529192974397354
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 4.773959005888173e-15
+      },
+      {
+        "index": 9,
+        "inputs": {
+          "feed_benzene_fraction": 0.49900771875791133,
+          "feed_flow_kmol_h": 99.38927741570393
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1303.9592305072422,
+          "condenser_kW": -1282.7305852117813,
+          "specific_distillate_kWh_kmol": 26.079184610144843,
+          "specific_recovered_benzene_kWh_kmol": 26.356793998855277,
+          "recovery": 0.9975269417224337,
+          "distillate_benzene": 0.9894672550567989,
+          "bottoms_benzene": 0.0024834102823623194
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 4.9625983961607966e-14
+      },
+      {
+        "index": 10,
+        "inputs": {
+          "feed_benzene_fraction": 0.49741596048465164,
+          "feed_flow_kmol_h": 99.93344200745406
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1303.6744691624926,
+          "condenser_kW": -1282.2754918518217,
+          "specific_distillate_kWh_kmol": 26.073489383249854,
+          "specific_recovered_benzene_kWh_kmol": 26.30377605059695,
+          "recovery": 0.9970581776627405,
+          "distillate_benzene": 0.9912451099452744,
+          "bottoms_benzene": 0.002928569268268899
+        },
+        "quality_violation": false,
+        "max_scaled_residual": 3.1084907355016082e-12
+      },
+      {
+        "index": 11,
+        "inputs": {
+          "feed_benzene_fraction": 0.5085352997769721,
+          "feed_flow_kmol_h": 99.08760753157446
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1301.660533572305,
+          "condenser_kW": -1280.8169036598338,
+          "specific_distillate_kWh_kmol": 26.0332106714461,
+          "specific_recovered_benzene_kWh_kmol": 26.113871717401285,
+          "recovery": 0.98920436409956,
+          "distillate_benzene": 0.9969111801257171,
+          "bottoms_benzene": 0.01108196592433286
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 5.664974412381595e-14
+      },
+      {
+        "index": 12,
+        "inputs": {
+          "feed_benzene_fraction": 0.5028773024016133,
+          "feed_flow_kmol_h": 99.3085789841351
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1302.663707740044,
+          "condenser_kW": -1281.4142825939402,
+          "specific_distillate_kWh_kmol": 26.053274154800878,
+          "specific_recovered_benzene_kWh_kmol": 26.194818677584884,
+          "recovery": 0.9957908141243598,
+          "distillate_benzene": 0.9945964686938212,
+          "bottoms_benzene": 0.004263089206560822
+        },
+        "quality_violation": false,
+        "max_scaled_residual": 6.7443735441337024e-12
+      },
+      {
+        "index": 13,
+        "inputs": {
+          "feed_benzene_fraction": 0.5064552322654166,
+          "feed_flow_kmol_h": 100.36609790648491
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1301.4308544078401,
+          "condenser_kW": -1280.7420658972194,
+          "specific_distillate_kWh_kmol": 26.028617088156803,
+          "specific_recovered_benzene_kWh_kmol": 26.10168649839567,
+          "recovery": 0.9808993069418227,
+          "distillate_benzene": 0.9972005866270994,
+          "bottoms_benzene": 0.019276976692931047
+        },
+        "quality_violation": true,
+        "max_scaled_residual": 9.776802511531103e-14
+      },
+      {
+        "index": 14,
+        "inputs": {
+          "feed_benzene_fraction": 0.49886828397654664,
+          "feed_flow_kmol_h": 100.48952431181563
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1302.5546860521783,
+          "condenser_kW": -1281.113651545801,
+          "specific_distillate_kWh_kmol": 26.051093721043568,
+          "specific_recovered_benzene_kWh_kmol": 26.161958551035042,
+          "recovery": 0.9931595609767748,
+          "distillate_benzene": 0.9957623650471272,
+          "bottoms_benzene": 0.006791870296747549
+        },
+        "quality_violation": false,
+        "max_scaled_residual": 1.7631428259694444e-11
+      },
+      {
+        "index": 15,
+        "inputs": {
+          "feed_benzene_fraction": 0.49454477443569556,
+          "feed_flow_kmol_h": 100.93501946486842
+        },
+        "status": "VERIFIED",
+        "outputs": {
+          "reboiler_kW": 1303.2492024112798,
+          "condenser_kW": -1281.596873082821,
+          "specific_distillate_kWh_kmol": 26.064984048225597,
+          "specific_recovered_benzene_kWh_kmol": 26.225290201694744,
+          "recovery": 0.9955422061752924,
+          "distillate_benzene": 0.993887344916443,
+          "bottoms_benzene": 0.004368687605624144
+        },
+        "quality_violation": false,
+        "max_scaled_residual": 1.3340756713359011e-12
+      }
+    ],
+    "statistics": {
+      "reboiler_kW": {
+        "minimum": 1301.234506478659,
+        "maximum": 1304.9414008083727,
+        "mean": 1302.6241721940073,
+        "std_sample": 1.3389451854478294,
+        "p05": 1301.260151763456,
+        "p95": 1304.6737092543774
+      },
+      "distillate_benzene": {
+        "minimum": 0.9864641966026789,
+        "maximum": 0.9972966536223381,
+        "mean": 0.9939571514954239,
+        "std_sample": 0.004125126030740348,
+        "p05": 0.9866757715080793,
+        "p95": 0.9972845215010603
+      },
+      "bottoms_benzene": {
+        "minimum": 0.002143920009089584,
+        "maximum": 0.023387379517159634,
+        "mean": 0.010824547854629732,
+        "std_sample": 0.008250141086687784,
+        "p05": 0.0023033806006685364,
+        "p95": 0.022581893670142905
+      }
+    },
+    "sensitivity_ranking": [
+      {
+        "parameter": "feed_benzene_fraction",
+        "output": "reboiler_kW",
+        "spearman": -0.9058823529411765,
+        "absolute_spearman": 0.9058823529411765
+      },
+      {
+        "parameter": "feed_benzene_fraction",
+        "output": "distillate_benzene",
+        "spearman": 0.8676470588235294,
+        "absolute_spearman": 0.8676470588235294
+      },
+      {
+        "parameter": "feed_benzene_fraction",
+        "output": "bottoms_benzene",
+        "spearman": 0.7823529411764706,
+        "absolute_spearman": 0.7823529411764706
+      },
+      {
+        "parameter": "feed_flow_kmol_h",
+        "output": "bottoms_benzene",
+        "spearman": 0.43529411764705883,
+        "absolute_spearman": 0.43529411764705883
+      },
+      {
+        "parameter": "feed_flow_kmol_h",
+        "output": "distillate_benzene",
+        "spearman": 0.2735294117647059,
+        "absolute_spearman": 0.2735294117647059
+      },
+      {
+        "parameter": "feed_flow_kmol_h",
+        "output": "reboiler_kW",
+        "spearman": -0.2058823529411765,
+        "absolute_spearman": 0.2058823529411765
+      }
+    ],
+    "solved_samples": 16,
+    "failed_samples": 0,
+    "quality_violations": 12,
+    "qualified_fraction": 0.25,
+    "interpretation": "Independent draws from declared distributions only. Quantiles and ranks conditional on successful solves. Failed samples are unqualified, not demonstrated quality violations. Finite Monte Carlo estimates, not measured plant probabilities; no experimental validation. Spearman ranks are screening, not causal or global sensitivity indices.",
+    "limitations": [
+      "Property coefficients and measurement errors are not inferred from these feed/operating distributions. Supply justified property/sensor data for those studies."
+    ]
+  }
+}

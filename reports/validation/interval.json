@@ -1,0 +1,115 @@
+{
+  "configuration": {
+    "steady": {
+      "feed": {
+        "flow_kmol_h": 100,
+        "benzene_fraction": 0.5,
+        "condition": "saturated-liquid",
+        "temperature_K": null
+      },
+      "column": {
+        "trays": 20,
+        "feed_stage": 10
+      },
+      "pressure": {
+        "top_kPa": 101.325,
+        "drop_per_stage_kPa": 0
+      },
+      "operating": {
+        "reflux_ratio": 2,
+        "distillate_kmol_h": 50
+      },
+      "thermodynamic_model": "ideal-raoult-column-v2"
+    },
+    "parameter": "feed_benzene_fraction",
+    "lower": 0.48,
+    "upper": 0.52,
+    "points": 3,
+    "assumption_source": "Illustrative engineering sensitivity interval selected during development; not a measured uncertainty distribution"
+  },
+  "environment": {
+    "application_version": "0.7.0",
+    "source_sha256": "259b63628430b2dcccf7446a188a1ae4b88d1fbe65308dfb25872ac05275eaf5",
+    "python": "3.14.10 (v3.14.10:b703b2c5e70, Oct 25 2026, 14:17:53) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "platform": "macOS-26.0-arm64-arm-64bit-Mach-O",
+    "random_seed": null
+  },
+  "rows": [
+    {
+      "input": 0.48,
+      "status": "VERIFIED",
+      "outputs": {
+        "reboiler_kW": 1310.9836284171668,
+        "condenser_kW": -1290.4503698163019,
+        "specific_distillate_kWh_kmol": 26.219672568343334,
+        "specific_recovered_benzene_kWh_kmol": 27.352932057111836,
+        "recovery": 0.998509368879758,
+        "distillate_benzene": 0.9585689941245676,
+        "bottoms_benzene": 0.0014310058805544479
+      },
+      "quality_violation": true
+    },
+    {
+      "input": 0.5,
+      "status": "VERIFIED",
+      "outputs": {
+        "reboiler_kW": 1302.7126554903296,
+        "condenser_kW": -1281.3134449917595,
+        "specific_distillate_kWh_kmol": 26.05425310980659,
+        "specific_recovered_benzene_kWh_kmol": 26.1855010352458,
+        "recovery": 0.9949877634473158,
+        "distillate_benzene": 0.9949877634473159,
+        "bottoms_benzene": 0.005012236552735083
+      },
+      "quality_violation": false
+    },
+    {
+      "input": 0.52,
+      "status": "VERIFIED",
+      "outputs": {
+        "reboiler_kW": 1299.8756564744374,
+        "condenser_kW": -1280.606611694036,
+        "specific_distillate_kWh_kmol": 25.99751312948875,
+        "specific_recovered_benzene_kWh_kmol": 26.05681635772924,
+        "recovery": 0.959350076968997,
+        "distillate_benzene": 0.9977240800477568,
+        "bottoms_benzene": 0.04227591995009461
+      },
+      "quality_violation": true
+    }
+  ],
+  "ranges": {
+    "reboiler_kW": [
+      1299.8756564744374,
+      1310.9836284171668
+    ],
+    "condenser_kW": [
+      -1290.4503698163019,
+      -1280.606611694036
+    ],
+    "specific_distillate_kWh_kmol": [
+      25.99751312948875,
+      26.219672568343334
+    ],
+    "specific_recovered_benzene_kWh_kmol": [
+      26.05681635772924,
+      27.352932057111836
+    ],
+    "recovery": [
+      0.959350076968997,
+      0.998509368879758
+    ],
+    "distillate_benzene": [
+      0.9585689941245676,
+      0.9977240800477568
+    ],
+    "bottoms_benzene": [
+      0.0014310058805544479,
+      0.04227591995009461
+    ]
+  },
+  "scenario_violation_fraction": 0.6666666666666666,
+  "interpretation": "User-specified deterministic interval, not a probability distribution. Failed cases counted as unqualified. No confidence or probability-of-failure claim."
+}

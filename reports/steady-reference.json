@@ -1,0 +1,757 @@
+{
+  "schema_version": 1,
+  "run_id": "45e21681-bc5b-49be-a41b-8693446cfe43",
+  "timestamp": "2026-11-18T10:55:28.067910+00:00",
+  "validated": true,
+  "validation_scope": "numerical_conservation_only",
+  "status": "completed",
+  "converged": true,
+  "configuration": {
+    "feed": {
+      "flow_kmol_h": 100,
+      "benzene_fraction": 0.5,
+      "condition": "saturated-liquid",
+      "temperature_K": null
+    },
+    "column": {
+      "trays": 20,
+      "feed_stage": 10
+    },
+    "pressure": {
+      "top_kPa": 101.325,
+      "drop_per_stage_kPa": 0
+    },
+    "operating": {
+      "reflux_ratio": 2,
+      "distillate_kmol_h": 50
+    },
+    "thermodynamic_model": "ideal-raoult-column-v2"
+  },
+  "thermodynamic_model": "ideal-raoult-column-v2",
+  "units": {
+    "temperature": "K",
+    "pressure": "kPa",
+    "flow": "kmol/h",
+    "enthalpy": "kJ/kmol",
+    "duty": "kW",
+    "balance_energy": "kJ/h"
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "temperature_K": 353.47057244993823,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.9870637384164117,
+      "y_benzene": 0.9949877634473159,
+      "liquid_flow_kmol_h": 99.8415762324569,
+      "vapor_flow_kmol_h": 149.99999999999866,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 8165.581276949184,
+      "vapor_enthalpy_kJ_kmol": 38882.31108294986,
+      "liquid_composition": [
+        0.9870637384164117,
+        0.012936261583588293
+      ],
+      "vapor_composition": [
+        0.9949877634473159,
+        0.005012236552684124
+      ]
+    },
+    {
+      "stage": 2,
+      "temperature_K": 353.7416538185404,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.9736833931249074,
+      "y_benzene": 0.9897078727181655,
+      "liquid_flow_kmol_h": 99.57851295385176,
+      "vapor_flow_kmol_h": 149.8415762324556,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 8224.784304569863,
+      "vapor_enthalpy_kJ_kmol": 38938.00688949765,
+      "liquid_composition": [
+        0.9736833931249074,
+        0.02631660687509263
+      ],
+      "vapor_composition": [
+        0.9897078727181655,
+        0.010292127281834484
+      ]
+    },
+    {
+      "stage": 3,
+      "temperature_K": 354.1928614384837,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.9516733178174887,
+      "y_benzene": 0.9808048606076653,
+      "liquid_flow_kmol_h": 99.15759006872372,
+      "vapor_flow_kmol_h": 149.57851295385052,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 8323.42784346533,
+      "vapor_enthalpy_kJ_kmol": 39031.53933843581,
+      "liquid_composition": [
+        0.9516733178174887,
+        0.04832668218251135
+      ],
+      "vapor_composition": [
+        0.9808048606076653,
+        0.019195139392334748
+      ]
+    },
+    {
+      "stage": 4,
+      "temperature_K": 354.9179943283352,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.916970911495093,
+      "y_benzene": 0.966193009912896,
+      "liquid_flow_kmol_h": 98.52247735320914,
+      "vapor_flow_kmol_h": 149.15759006872253,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 8482.218872116398,
+      "vapor_enthalpy_kJ_kmol": 39184.052688862874,
+      "liquid_composition": [
+        0.916970911495093,
+        0.08302908850490698
+      ],
+      "vapor_composition": [
+        0.966193009912896,
+        0.03380699008710397
+      ]
+    },
+    {
+      "stage": 5,
+      "temperature_K": 356.02100897084574,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.8657184717682707,
+      "y_benzene": 0.9432352363779443,
+      "liquid_flow_kmol_h": 97.6445860017835,
+      "vapor_flow_kmol_h": 148.52247735320802,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 8724.361623904557,
+      "vapor_enthalpy_kJ_kmol": 39421.35320660464,
+      "liquid_composition": [
+        0.8657184717682707,
+        0.13428152823172934
+      ],
+      "vapor_composition": [
+        0.9432352363779443,
+        0.056764763622055736
+      ]
+    },
+    {
+      "stage": 6,
+      "temperature_K": 357.56863855464076,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.7967853346731225,
+      "y_benzene": 0.9094956583145721,
+      "liquid_flow_kmol_h": 96.56886092751617,
+      "vapor_flow_kmol_h": 147.64458600178244,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 9065.290951912431,
+      "vapor_enthalpy_kJ_kmol": 39765.457440835846,
+      "liquid_composition": [
+        0.7967853346731225,
+        0.20321466532687749
+      ],
+      "vapor_composition": [
+        0.9094956583145721,
+        0.09050434168542787
+      ]
+    },
+    {
+      "stage": 7,
+      "temperature_K": 359.51665168185457,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.7146610115289701,
+      "y_benzene": 0.8643994334386818,
+      "liquid_flow_kmol_h": 95.43319256625418,
+      "vapor_flow_kmol_h": 146.56886092751515,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 9496.2924739873,
+      "vapor_enthalpy_kJ_kmol": 40217.905809103526,
+      "liquid_composition": [
+        0.7146610115289701,
+        0.2853389884710299
+      ],
+      "vapor_composition": [
+        0.8643994334386818,
+        0.13560056656131825
+      ]
+    },
+    {
+      "stage": 8,
+      "temperature_K": 361.6681956743823,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.629525044019027,
+      "y_benzene": 0.8110374806732529,
+      "liquid_flow_kmol_h": 94.41367656057456,
+      "vapor_flow_kmol_h": 145.4331925662532,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 9974.627383997837,
+      "vapor_enthalpy_kJ_kmol": 40743.99541056475,
+      "liquid_composition": [
+        0.629525044019027,
+        0.370474955980973
+      ],
+      "vapor_composition": [
+        0.8110374806732529,
+        0.18896251932674712
+      ]
+    },
+    {
+      "stage": 9,
+      "temperature_K": 363.73643065565415,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.5527564408859797,
+      "y_benzene": 0.7560583226295778,
+      "liquid_flow_kmol_h": 93.62767199552442,
+      "vapor_flow_kmol_h": 144.41367656057363,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 10436.608696200567,
+      "vapor_enthalpy_kJ_kmol": 41277.31671779994,
+      "liquid_composition": [
+        0.5527564408859797,
+        0.44724355911402025
+      ],
+      "vapor_composition": [
+        0.7560583226295778,
+        0.24394167737042216
+      ]
+    },
+    {
+      "stage": 10,
+      "temperature_K": 365.48245175366435,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.4915210838562741,
+      "y_benzene": 0.7067070398259557,
+      "liquid_flow_kmol_h": 193.01644799042205,
+      "vapor_flow_kmol_h": 143.62767199552354,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 10828.204829003515,
+      "vapor_enthalpy_kJ_kmol": 41749.77645023791,
+      "liquid_composition": [
+        0.4915210838562741,
+        0.508478916143726
+      ],
+      "vapor_composition": [
+        0.7067070398259557,
+        0.29329296017404427
+      ]
+    },
+    {
+      "stage": 11,
+      "temperature_K": 366.99780566827405,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.4408469648661822,
+      "y_benzene": 0.6616095086981999,
+      "liquid_flow_kmol_h": 192.23340860388413,
+      "vapor_flow_kmol_h": 143.01644799042126,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 11169.209115380232,
+      "vapor_enthalpy_kJ_kmol": 42177.11408986752,
+      "liquid_composition": [
+        0.4408469648661822,
+        0.5591530351338179
+      ],
+      "vapor_composition": [
+        0.6616095086981999,
+        0.3383904913018001
+      ]
+    },
+    {
+      "stage": 12,
+      "temperature_K": 369.1419695941332,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.37280205878041306,
+      "y_benzene": 0.5940580608356435,
+      "liquid_flow_kmol_h": 191.3876476841739,
+      "vapor_flow_kmol_h": 142.23340860388345,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 11653.482085890037,
+      "vapor_enthalpy_kJ_kmol": 42810.57881436067,
+      "liquid_composition": [
+        0.37280205878041306,
+        0.6271979412195869
+      ],
+      "vapor_composition": [
+        0.5940580608356435,
+        0.4059419391643565
+      ]
+    },
+    {
+      "stage": 13,
+      "temperature_K": 371.8308395684674,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.29305271915373526,
+      "y_benzene": 0.5028663990010115,
+      "liquid_flow_kmol_h": 190.69921346636366,
+      "vapor_flow_kmol_h": 141.38764768417326,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 12263.632728324079,
+      "vapor_enthalpy_kJ_kmol": 43655.383155877265,
+      "liquid_composition": [
+        0.29305271915373526,
+        0.7069472808462647
+      ],
+      "vapor_composition": [
+        0.5028663990010115,
+        0.4971336009989885
+      ]
+    },
+    {
+      "stage": 14,
+      "temperature_K": 374.7457778214513,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.21295647327314376,
+      "y_benzene": 0.3954130932825771,
+      "liquid_flow_kmol_h": 190.3511372020453,
+      "vapor_flow_kmol_h": 140.69921346636306,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 12928.586245185346,
+      "vapor_enthalpy_kJ_kmol": 44638.945522221395,
+      "liquid_composition": [
+        0.21295647327314376,
+        0.7870435267268563
+      ],
+      "vapor_composition": [
+        0.3954130932825771,
+        0.6045869067174229
+      ]
+    },
+    {
+      "stage": 15,
+      "temperature_K": 377.45556770353096,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.1438417914846622,
+      "y_benzene": 0.28703647036681573,
+      "liquid_flow_kmol_h": 190.34843642388955,
+      "vapor_flow_kmol_h": 140.35113720204478,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 13549.957468434359,
+      "vapor_enthalpy_kJ_kmol": 45621.08032214142,
+      "liquid_composition": [
+        0.1438417914846622,
+        0.8561582085153379
+      ],
+      "vapor_composition": [
+        0.28703647036681573,
+        0.7129635296331842
+      ]
+    },
+    {
+      "stage": 16,
+      "temperature_K": 379.6422919993265,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.09147598693093238,
+      "y_benzene": 0.19330068054297506,
+      "liquid_flow_kmol_h": 190.54664784376754,
+      "vapor_flow_kmol_h": 140.3484364238891,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 14053.625343872012,
+      "vapor_enthalpy_kJ_kmol": 46464.44800741154,
+      "liquid_composition": [
+        0.09147598693093238,
+        0.9085240130690676
+      ],
+      "vapor_composition": [
+        0.19330068054297506,
+        0.8066993194570249
+      ]
+    },
+    {
+      "stage": 17,
+      "temperature_K": 381.2157121137526,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.05553649069247863,
+      "y_benzene": 0.12223579220011162,
+      "liquid_flow_kmol_h": 190.79101103755752,
+      "vapor_flow_kmol_h": 140.54664784376712,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 14417.263602795903,
+      "vapor_enthalpy_kJ_kmol": 47100.87867836133,
+      "liquid_composition": [
+        0.05553649069247863,
+        0.9444635093075213
+      ],
+      "vapor_composition": [
+        0.12223579220011162,
+        0.8777642077998884
+      ]
+    },
+    {
+      "stage": 18,
+      "temperature_K": 382.2571692069064,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.03250327702751765,
+      "y_benzene": 0.07347948782255487,
+      "liquid_flow_kmol_h": 190.9970426338785,
+      "vapor_flow_kmol_h": 140.79101103755718,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 14658.525183958942,
+      "vapor_enthalpy_kJ_kmol": 47536.29979118273,
+      "liquid_composition": [
+        0.03250327702751765,
+        0.9674967229724823
+      ],
+      "vapor_composition": [
+        0.07347948782255487,
+        0.9265205121774451
+      ]
+    },
+    {
+      "stage": 19,
+      "temperature_K": 382.9090151704855,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.01838120160433316,
+      "y_benzene": 0.04225207741412255,
+      "liquid_flow_kmol_h": 191.14333143773933,
+      "vapor_flow_kmol_h": 140.9970426338782,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 14809.760259160934,
+      "vapor_enthalpy_kJ_kmol": 47814.72180540001,
+      "liquid_composition": [
+        0.01838120160433316,
+        0.9816187983956668
+      ],
+      "vapor_composition": [
+        0.04225207741412255,
+        0.9577479225858775
+      ]
+    },
+    {
+      "stage": 20,
+      "temperature_K": 383.3028305350556,
+      "pressure_kPa": 101.325,
+      "x_benzene": 0.009956410664942803,
+      "y_benzene": 0.023117155090558415,
+      "liquid_flow_kmol_h": 191.2380449792449,
+      "vapor_flow_kmol_h": 141.14333143773914,
+      "liquid_holdup_kmol": null,
+      "liquid_enthalpy_kJ_kmol": 14901.215370331334,
+      "vapor_enthalpy_kJ_kmol": 47985.16695158551,
+      "liquid_composition": [
+        0.009956410664942803,
+        0.9900435893350572
+      ],
+      "vapor_composition": [
+        0.023117155090558415,
+        0.9768828449094416
+      ]
+    }
+  ],
+  "kettle": {
+    "stage": 21,
+    "temperature_K": 383.5356926923912,
+    "pressure_kPa": 101.325,
+    "x_benzene": 0.005012236552735138,
+    "y_benzene": 0.011706708933704308,
+    "liquid_flow_kmol_h": 50.00000000000006,
+    "vapor_flow_kmol_h": 141.23804497924476,
+    "liquid_holdup_kmol": null,
+    "liquid_enthalpy_kJ_kmol": 14955.323007051276,
+    "vapor_enthalpy_kJ_kmol": 48086.751028361476,
+    "liquid_composition": [
+      0.005012236552735138,
+      0.9949877634472649
+    ],
+    "vapor_composition": [
+      0.011706708933704308,
+      0.9882932910662957
+    ]
+  },
+  "condenser": {
+    "temperature_K": 353.3111622329461,
+    "pressure_kPa": 101.325,
+    "benzene_fraction": 0.9949877634473159,
+    "reflux_kmol_h": 100,
+    "enthalpy_kJ_kmol": 8130.788403147285
+  },
+  "feed": {
+    "flow_kmol_h": 100,
+    "benzene_fraction": 0.5,
+    "temperature_K": 365.23528529033894,
+    "enthalpy_kJ_kmol": 10772.684127150904,
+    "stage": 10
+  },
+  "products": {
+    "distillate_benzene": 0.9949877634473159,
+    "bottoms_toluene": 0.9949877634472649,
+    "distillate_kmol_h": 50,
+    "bottoms_kmol_h": 50
+  },
+  "duties": {
+    "reboiler_kW": 1302.7126554903296,
+    "condenser_kW": -1281.3134449917595
+  },
+  "diagnostics": {
+    "converged": true,
+    "material_residual": 2.5475732634561155e-14,
+    "energy_residual": 3.0284390726766237e-15,
+    "property_domain_valid": true,
+    "warnings": [
+      "Numerically verified MESH solution; not experimentally validated.",
+      "Ideal VLE and approximate pressure-independent caloric model; no statistical uncertainty quantified.",
+      "No direct HYSYS or independent full-column benchmark has been performed.",
+      "No hydraulics, holdups, pressure dynamics, heat losses or tray efficiency model."
+    ],
+    "benchmark_deviation": null,
+    "max_scaled_mesh_residual": 1.0547118733938987e-14,
+    "total_balance_kmol_h": 0.0,
+    "benzene_balance_kmol_h": -2.5475732634561155e-12,
+    "toluene_balance_kmol_h": 2.5437429940211587e-12,
+    "energy_balance_kJ_h": 1.4202669262886047e-08,
+    "energy_relative_error": 3.0284390726766237e-15,
+    "condenser_material_kmol_h": -1.3358203432289883e-12,
+    "temperature_min_K": 353.3111622329461,
+    "temperature_max_K": 383.5356926923912,
+    "flow_min_kmol_h": 50.00000000000006,
+    "flow_max_kmol_h": 193.01644799042205,
+    "function_evaluations": 104,
+    "jacobian_evaluations": 89,
+    "residual_evaluations": 9539,
+    "termination_reason": "`gtol` termination condition is satisfied.",
+    "termination_code": 1,
+    "iteration_count": null,
+    "iteration_count_note": "SciPy least_squares exposes evaluations, not accepted iterations"
+  },
+  "stagewise_residuals": [
+    {
+      "stage": 1,
+      "total_kmol_h": 2.842170943040401e-14,
+      "benzene_kmol_h": -8.526512829121202e-14,
+      "toluene_kmol_h": 1.1368683772161603e-13,
+      "vle_benzene": 2.55351295663786e-15,
+      "vle_toluene": 1.474514954580286e-16,
+      "energy_kJ_h": -9.313225746154785e-10,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 2.55351295663786e-15
+    },
+    {
+      "stage": 2,
+      "total_kmol_h": 8.526512829121202e-14,
+      "benzene_kmol_h": -1.1368683772161603e-13,
+      "toluene_kmol_h": 1.9895196601282808e-13,
+      "vle_benzene": 9.992007221626409e-16,
+      "vle_toluene": 1.2836953722228372e-16,
+      "energy_kJ_h": 1.862645149230957e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 1.1368683772161603e-15
+    },
+    {
+      "stage": 3,
+      "total_kmol_h": 5.684341886080802e-14,
+      "benzene_kmol_h": -1.4210854715202004e-13,
+      "toluene_kmol_h": 1.9895196601282808e-13,
+      "vle_benzene": 6.661338147750939e-16,
+      "vle_toluene": -5.204170427930421e-17,
+      "energy_kJ_h": -2.7939677238464355e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 1.4210854715202005e-15
+    },
+    {
+      "stage": 4,
+      "total_kmol_h": 5.684341886080802e-14,
+      "benzene_kmol_h": 8.526512829121202e-14,
+      "toluene_kmol_h": -2.8421709430404004e-14,
+      "vle_benzene": 3.4416913763379853e-15,
+      "vle_toluene": -1.1796119636642288e-16,
+      "energy_kJ_h": 4.6566128730773926e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 3.4416913763379853e-15
+    },
+    {
+      "stage": 5,
+      "total_kmol_h": 5.684341886080802e-14,
+      "benzene_kmol_h": -5.684341886080802e-14,
+      "toluene_kmol_h": 1.1368683772161603e-13,
+      "vle_benzene": 4.440892098500626e-16,
+      "vle_toluene": -4.926614671774132e-16,
+      "energy_kJ_h": -9.313225746154785e-10,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 5.684341886080802e-16
+    },
+    {
+      "stage": 6,
+      "total_kmol_h": 2.842170943040401e-14,
+      "benzene_kmol_h": -2.5579538487363607e-13,
+      "toluene_kmol_h": 2.8421709430404007e-13,
+      "vle_benzene": 3.4416913763379853e-15,
+      "vle_toluene": -7.355227538141662e-16,
+      "energy_kJ_h": -3.725290298461914e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 3.4416913763379853e-15
+    },
+    {
+      "stage": 7,
+      "total_kmol_h": 5.684341886080802e-14,
+      "benzene_kmol_h": 1.4210854715202004e-14,
+      "toluene_kmol_h": 4.263256414560601e-14,
+      "vle_benzene": 4.551914400963142e-15,
+      "vle_toluene": -1.1102230246251565e-15,
+      "energy_kJ_h": 3.725290298461914e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 4.551914400963142e-15
+    },
+    {
+      "stage": 8,
+      "total_kmol_h": 2.842170943040401e-14,
+      "benzene_kmol_h": -4.263256414560601e-14,
+      "toluene_kmol_h": 7.105427357601002e-14,
+      "vle_benzene": 4.9960036108132044e-15,
+      "vle_toluene": -1.0824674490095276e-15,
+      "energy_kJ_h": -1.862645149230957e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 4.9960036108132044e-15
+    },
+    {
+      "stage": 9,
+      "total_kmol_h": 5.684341886080802e-14,
+      "benzene_kmol_h": -4.263256414560601e-14,
+      "toluene_kmol_h": 9.947598300641404e-14,
+      "vle_benzene": 3.1086244689504383e-15,
+      "vle_toluene": -9.71445146547012e-16,
+      "energy_kJ_h": 9.313225746154785e-10,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 3.1086244689504383e-15
+    },
+    {
+      "stage": 10,
+      "total_kmol_h": 8.526512829121202e-14,
+      "benzene_kmol_h": 9.947598300641404e-14,
+      "toluene_kmol_h": -1.4210854715202016e-14,
+      "vle_benzene": 2.9976021664879227e-15,
+      "vle_toluene": -4.440892098500626e-16,
+      "energy_kJ_h": 0.0,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 2.9976021664879227e-15
+    },
+    {
+      "stage": 11,
+      "total_kmol_h": 8.526512829121202e-14,
+      "benzene_kmol_h": -7.105427357601002e-14,
+      "toluene_kmol_h": 1.5631940186722204e-13,
+      "vle_benzene": 5.10702591327572e-15,
+      "vle_toluene": -7.216449660063518e-16,
+      "energy_kJ_h": -6.519258022308349e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 5.10702591327572e-15
+    },
+    {
+      "stage": 12,
+      "total_kmol_h": 2.842170943040401e-14,
+      "benzene_kmol_h": -2.7000623958883807e-13,
+      "toluene_kmol_h": 2.984279490192421e-13,
+      "vle_benzene": 8.43769498715119e-15,
+      "vle_toluene": -2.1649348980190553e-15,
+      "energy_kJ_h": 1.210719347000122e-08,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 8.43769498715119e-15
+    },
+    {
+      "stage": 13,
+      "total_kmol_h": 2.842170943040401e-14,
+      "benzene_kmol_h": 2.4158453015843406e-13,
+      "toluene_kmol_h": -2.1316282072803008e-13,
+      "vle_benzene": 1.0547118733938987e-14,
+      "vle_toluene": -2.9976021664879227e-15,
+      "energy_kJ_h": 9.313225746154785e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 1.0547118733938987e-14
+    },
+    {
+      "stage": 14,
+      "total_kmol_h": 8.526512829121202e-14,
+      "benzene_kmol_h": -2.842170943040401e-14,
+      "toluene_kmol_h": 1.1368683772161603e-13,
+      "vle_benzene": 9.825473767932635e-15,
+      "vle_toluene": -2.55351295663786e-15,
+      "energy_kJ_h": 1.862645149230957e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 9.825473767932635e-15
+    },
+    {
+      "stage": 15,
+      "total_kmol_h": 2.842170943040401e-14,
+      "benzene_kmol_h": -9.947598300641404e-14,
+      "toluene_kmol_h": 1.2789769243681806e-13,
+      "vle_benzene": 6.716849298982197e-15,
+      "vle_toluene": -6.661338147750939e-16,
+      "energy_kJ_h": -9.313225746154785e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 6.716849298982197e-15
+    },
+    {
+      "stage": 16,
+      "total_kmol_h": 2.842170943040401e-14,
+      "benzene_kmol_h": -1.0658141036401503e-13,
+      "toluene_kmol_h": 1.3500311979441904e-13,
+      "vle_benzene": 3.941291737419306e-15,
+      "vle_toluene": 8.881784197001252e-16,
+      "energy_kJ_h": 6.519258022308349e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 3.941291737419306e-15
+    },
+    {
+      "stage": 17,
+      "total_kmol_h": 8.526512829121202e-14,
+      "benzene_kmol_h": -5.684341886080802e-14,
+      "toluene_kmol_h": 1.4210854715202004e-13,
+      "vle_benzene": 1.9567680809018384e-15,
+      "vle_toluene": 1.9984014443252818e-15,
+      "energy_kJ_h": 4.6566128730773926e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 1.9984014443252818e-15
+    },
+    {
+      "stage": 18,
+      "total_kmol_h": 2.842170943040401e-14,
+      "benzene_kmol_h": -6.394884621840902e-14,
+      "toluene_kmol_h": 9.237055564881302e-14,
+      "vle_benzene": 7.216449660063518e-16,
+      "vle_toluene": 1.1102230246251565e-15,
+      "energy_kJ_h": -1.862645149230957e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 1.1102230246251565e-15
+    },
+    {
+      "stage": 19,
+      "total_kmol_h": 1.1368683772161603e-13,
+      "benzene_kmol_h": -6.039613253960852e-14,
+      "toluene_kmol_h": 1.7408297026122455e-13,
+      "vle_benzene": 2.220446049250313e-16,
+      "vle_toluene": -1.2212453270876722e-15,
+      "energy_kJ_h": -9.313225746154785e-10,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 1.2212453270876722e-15
+    },
+    {
+      "stage": 20,
+      "total_kmol_h": 5.684341886080802e-14,
+      "benzene_kmol_h": -5.551115123125783e-14,
+      "toluene_kmol_h": 1.1235457009206585e-13,
+      "vle_benzene": 1.2836953722228372e-16,
+      "vle_toluene": 2.220446049250313e-16,
+      "energy_kJ_h": 1.862645149230957e-09,
+      "energy_note": "Adiabatic tray balance",
+      "max_scaled": 5.684341886080802e-16
+    },
+    {
+      "stage": 21,
+      "total_kmol_h": 8.526512829121202e-14,
+      "benzene_kmol_h": -4.707345624410664e-14,
+      "toluene_kmol_h": 1.3233858453531866e-13,
+      "vle_benzene": 1.0581813203458523e-16,
+      "vle_toluene": 7.771561172376096e-16,
+      "energy_kJ_h": 0.0,
+      "energy_note": "Duty derived from kettle energy equation",
+      "max_scaled": 8.526512829121202e-16
+    }
+  ],
+  "condenser_bubble_residual": 6.661338147750939e-16,
+  "assumptions": [
+    "Tray 1 top; tray 20 bottom; separate equilibrium kettle node 21.",
+    "Total condenser: saturated liquid, no subcooling; well-mixed drum.",
+    "R and D specified; Q_R, Q_C, product purities calculated.",
+    "Prescribed pressure profile, ideal stages, adiabatic trays; flow bound 50F is numerical only."
+  ],
+  "history": []
+}

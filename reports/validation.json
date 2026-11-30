@@ -1,0 +1,125 @@
+{
+  "python": "3.14.10",
+  "test_runner": "unittest (pytest unavailable)",
+  "tests_run": 30,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "reference_checks": [
+    {
+      "name": "benzene_psat_at_normal_boiling_kPa",
+      "calculated": 101.37008466743767,
+      "reference": 101.325,
+      "relative_error": 0.00044495107266384615,
+      "acceptance_relative": 0.002,
+      "passed": true,
+      "source": "NIST normal boiling temperature"
+    },
+    {
+      "name": "toluene_psat_at_normal_boiling_kPa",
+      "calculated": 101.40249392241074,
+      "reference": 101.325,
+      "relative_error": 0.000764805550562464,
+      "acceptance_relative": 0.002,
+      "passed": true,
+      "source": "NIST normal boiling temperature"
+    },
+    {
+      "name": "benzene_liquid_cp_298K",
+      "calculated": 136.01003141759526,
+      "reference": 135.69,
+      "relative_error": 0.002358548290922302,
+      "acceptance_relative": 0.02,
+      "passed": true,
+      "source": "Grolier et al. 1993"
+    },
+    {
+      "name": "toluene_liquid_cp_298K",
+      "calculated": 157.43417204971172,
+      "reference": 157.026,
+      "relative_error": 0.00259939150020827,
+      "acceptance_relative": 0.02,
+      "passed": true,
+      "source": "Fortier and Benson 1976"
+    },
+    {
+      "name": "benzene_vapor_cp_333K",
+      "calculated": 93.13074999999999,
+      "reference": 93.32,
+      "relative_error": 0.0020279682811830124,
+      "acceptance_relative": 0.02,
+      "passed": true,
+      "source": "Todd 1978"
+    },
+    {
+      "name": "toluene_vapor_cp_371K",
+      "calculated": 129.676,
+      "reference": 130.08,
+      "relative_error": 0.003105781057810786,
+      "acceptance_relative": 0.02,
+      "passed": true,
+      "source": "Scott 1962"
+    },
+    {
+      "name": "benzene_latent_353K_kJ_kmol",
+      "calculated": 30732.974367029856,
+      "reference": 30900,
+      "relative_error": 0.005405360290295924,
+      "acceptance_relative": 0.02,
+      "passed": true,
+      "source": "Svoboda et al. 1973"
+    },
+    {
+      "name": "toluene_latent_380K_kJ_kmol",
+      "calculated": 33405.400327685056,
+      "reference": 33500,
+      "relative_error": 0.0028238708153714986,
+      "acceptance_relative": 0.02,
+      "passed": true,
+      "source": "Natarajan and Viswanath 1985"
+    }
+  ],
+  "example_bubble": {
+    "temperature_K": 365.2127306073354,
+    "pressure_kPa": 101.325,
+    "liquid": [
+      0.5,
+      0.5
+    ],
+    "vapor": [
+      0.714066714525148,
+      0.28593328547404906
+    ],
+    "residual": -8.029132914089132e-13,
+    "iterations": 40,
+    "model": "ideal-raoult-v1",
+    "validation_status": "numerically_verified_not_binary_experimentally_validated"
+  },
+  "example_dew": {
+    "temperature_K": 371.8702129383154,
+    "pressure_kPa": 101.325,
+    "liquid": [
+      0.28983233253159196,
+      0.7101676674682285
+    ],
+    "vapor": [
+      0.5,
+      0.5
+    ],
+    "residual": -1.7963408538435033e-13,
+    "iterations": 40,
+    "model": "ideal-raoult-v1",
+    "validation_status": "numerically_verified_not_binary_experimentally_validated"
+  },
+  "phase2_gate": "HOLD",
+  "blockers": [
+    "Benzene Antoine range ends at 373.5 K; toluene-rich atmospheric bottoms unsupported",
+    "Binary experimental VLE validation absent",
+    "Caloric model uses ideal-gas/saturation approximation; broad-range liquid Cp validation pending",
+    "Starter download failed; source audit unavailable",
+    "SciPy/pytest/FastAPI installation blocked by network DNS; API unexecuted",
+    "Git initialization was also blocked: macOS Command Line Tools are absent. Source files exist, but no initialized Git repository or commit is claimed."
+  ],
+  "column_validation": "NOT IMPLEMENTED",
+  "dynamic_validation": "NOT IMPLEMENTED"
+}

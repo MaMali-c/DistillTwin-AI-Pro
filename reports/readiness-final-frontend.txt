@@ -1,0 +1,18 @@
+
+ RUN  v3.2.7 /Users/alishamshiri/Documents/Codex/2026-11-18/new-chat-2/distilltwin-phase1/frontend
+
+ ✓ src/test/steady.test.tsx (5 tests) 57ms
+ ✓ src/test/charts.test.tsx (2 tests) 217ms
+ ✓ src/optimization.test.tsx (4 tests) 216ms
+ ✓ src/test/dynamic.test.tsx (6 tests) 222ms
+ ✓ src/test/validation.test.tsx (4 tests) 315ms
+ ✓ src/test/components.test.tsx (5 tests) 389ms
+ ✓ src/test/control.test.tsx (6 tests) 495ms
+ ✓ src/test/workspace.test.ts (12 tests) 8ms
+ ✓ src/test/reliability.test.tsx (2 tests) 84ms
+
+ Test Files  9 passed (9)
+      Tests  46 passed (46)
+   Start at  00:56:45
+   Duration  1.93s (transform 554ms, setup 1.50s, collect 2.09s, tests 2.00s, environment 3.42s, prepare 567ms)
+

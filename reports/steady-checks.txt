@@ -1,0 +1,7 @@
+Observed verification results
+Python pytest: 48 passed; 18 subtests passed; 1 Starlette TestClient deprecation warning.
+Frontend Vitest: 4 test files passed; 24 tests passed.
+TypeScript tsc -b: exit 0.
+Vite production build: exit 0; nonblocking Zod PURE-comment warnings.
+Browser: Chrome, POST solve via UI, numerical diagnostics, products, duties, stage profile and 3D colors verified.
+Independent experimental full-column/HYSYS benchmark: NOT PERFORMED.

@@ -1,0 +1,21 @@
+{
+  "feed": {
+    "flow_kmol_h": 100.0,
+    "benzene_fraction": 0.5,
+    "condition": "saturated-liquid",
+    "temperature_K": null
+  },
+  "column": {
+    "trays": 20,
+    "feed_stage": 10
+  },
+  "pressure": {
+    "top_kPa": 101.325,
+    "drop_per_stage_kPa": 0.0
+  },
+  "operating": {
+    "reflux_ratio": 2.0,
+    "distillate_kmol_h": 50.0
+  },
+  "thermodynamic_model": "ideal-raoult-column-v2"
+}

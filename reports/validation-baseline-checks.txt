@@ -1,0 +1,508 @@
+COMMAND: /Users/alishamshiri/Documents/Codex/2026-11-18/new-chat-2/distilltwin-phase1/.venv/bin/python -m pytest tests -q
+.........................................................................................                                  [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /Users/alishamshiri/Documents/Codex/2026-11-18/new-chat-2/distilltwin-phase1/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+89 passed, 1 warning, 22 subtests passed in 313.69s (0:05:13)
+
+EXIT: 0
+COMMAND: /Users/alishamshiri/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node node_modules/typescript/bin/tsc -b
+
+EXIT: 0
+COMMAND: /Users/alishamshiri/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node node_modules/vitest/vitest.mjs run
+
+ RUN  v3.2.7 /Users/alishamshiri/Documents/Codex/2026-11-18/new-chat-2/distilltwin-phase1/frontend
+
+ ✓ src/test/workspace.test.ts (12 tests) 8ms
+ ✓ src/optimization.test.tsx (4 tests) 152ms
+ ❯ src/test/steady.test.tsx (5 tests | 1 failed) 56ms
+   ✓ accepts actual Python MESH output and preserves full metadata 9ms
+   × shows real solved profiles and diagnostics without enabling dynamic controls 45ms
+     → Unable to find an element with the text: NUMERICAL CHECKS PASSED. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mdata-testid[39m=[32m"Temperature profile (دما)"[39m
+    [36m>[39m
+      [0m[{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],"y":[353.47057244993823,353.7416538185404,354.1928614384837,354.9179943283352,356.02100897084574,357.56863855464076,359.51665168185457,361.6681956743823,363.73643065565415,365.48245175366435,366.99780566827405,369.1419695941332,371.8308395684674,374.7457778214513,377.45556770353096,379.6422919993265,381.2157121137526,382.2571692069064,382.9090151704855,383.3028305350556],"type":"scatter","mode":"lines+markers","name":"Temperature","line":{"color":"#36d0ec","width":2},"marker":{"size":4}}][0m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mdata-testid[39m=[32m"Composition profiles (ترکیب)"[39m
+    [36m>[39m
+      [0m[{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],"y":[0.9870637384164117,0.9736833931249074,0.9516733178174887,0.916970911495093,0.8657184717682707,0.7967853346731225,0.7146610115289701,0.629525044019027,0.5527564408859797,0.4915210838562741,0.4408469648661822,0.37280205878041306,0.29305271915373526,0.21295647327314376,0.1438417914846622,0.09147598693093238,0.05553649069247863,0.03250327702751765,0.01838120160433316,0.009956410664942803],"type":"scatter","mode":"lines+markers","name":"Liquid xB","line":{"color":"#36d0ec","width":2},"marker":{"size":4}},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],"y":[0.9949877634473159,0.9897078727181655,0.9808048606076653,0.966193009912896,0.9432352363779443,0.9094956583145721,0.8643994334386818,0.8110374806732529,0.7560583226295778,0.7067070398259557,0.6616095086981999,0.5940580608356435,0.5028663990010115,0.3954130932825771,0.28703647036681573,0.19330068054297506,0.12223579220011162,0.07347948782255487,0.04225207741412255,0.023117155090558415],"type":"scatter","mode":"lines+markers","name":"Vapor yB","line":{"color":"#b497f5","width":2},"marker":{"size":4}}][0m
+    [36m</div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"panel module"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"panel-heading"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0mValidation & Benchmark Center (اعتبارسنجی و مقایسه)[0m
+        [36m</h2>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag amber"[39m
+        [36m>[39m
+          [0mNOT TESTED[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<p>[39m
+        [0mCode verification ≠ solution verification ≠ physical validation. Every status below belongs to a specific evidence record. No application-wide accuracy percentage.[0m
+      [36m</p>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"metrics-list"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<span>[39m
+            [0mHYSYS reference[0m
+          [36m</span>[39m
+          [36m<strong>[39m
+            [0mNOT PERFORMED — REFERENCE DATA UNAVAILABLE[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<span>[39m
+            [0mExperimental validation / operational qualification[0m
+          [36m</span>[39m
+          [36m<strong>[39m
+            [0mNOT ESTABLISHED[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"form-grid"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mDynamic horizon (s)[0m
+          [36m<input[39m
+            [33mmax[39m=[32m"120"[39m
+            [33mmin[39m=[32m"10"[39m
+            [33mtype[39m=[32m"number"[39m
+            [33mvalue[39m=[32m"30"[39m
+          [36m/>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mInclude actual manual/PID/MPC benchmark[0m
+        [36m</label>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"primary"[39m
+      [36m>[39m
+        [0mRun numerical verification (اجرای آزمون)[0m
+      [36m</button>[39m
+      [36m<p[39m
+        [33mrole[39m=[32m"status"[39m
+      [36m/>[39m
+      [36m<h3>[39m
+        [0mIndependent simulator / experimental import[0m
+      [36m</h3>[39m
+      [36m<p>[39m
+        [0mUse the strict exchange template. Configuration is SI; explicit units apply to reference outputs. Importing a file does not authenticate its source or establish model equivalence.[0m
+      [36m</p>[39m
+      [36m<a[39m
+        [33mdownload[39m=[32m""[39m
+        [33mhref[39m=[32m"/api/validation/benchmarks/template.csv"[39m
+      [36m>[39m
+        [0mDownload blank CSV template[0m
+      [36m</a>[39m
+      [36m<label[39m
+        [33mclass[39m=[32m"field"[39m
+      [36m>[39m
+        [0mBenchmark CSV / Excel[0m
+        [36m<input[39m
+          [33maccept[39m=[32m".csv,.xlsx"[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+      [36m</label>[39m
+      [36m<button[39m
+        [33mdisabled[39m=[32m""[39m
+      [36m>[39m
+        [0mCheck equivalence and compare[0m
+      [36m</button>[39m
+      [36m<h3>[39m
+        [0mScenario interval analysis (تحلیل بازه‌ای)[0m
+      [36m</h3>[39m
+      [36m<p>[39m
+        [0mSupply your assumption source. Scenario fractions are not probabilities. Fixed R and D policy; quality checks use xD≥.99, xB≤.01.[0m
+      [36m</p>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"form-grid"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mParameter[0m
+          [36m<select>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"feed_benzene_fraction"[39m
+            [36m>[39m
+              [0mFeed benzene fraction[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"feed_flow_kmol_h"[39m
+            [36m>[39m
+              [0mFeed flow (kmol/h)[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"reflux_ratio"[39m
+            [36m>[39m
+              [0mReflux ratio[0m
+            [36m</option>[39m
+          [36m</select>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mlower[0m
+          [36m<input[39m
+            [33mstep[39m=[32m"any"[39m
+            [33mtype[39m=[32m"number"[39m
+            [33mvalue[39m=[32m"0.48"[39m
+          [36m/>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mupper[0m
+          [36m<input[39m
+            [33mstep[39m=[32m"any"[39m
+            [33mtype[39m=[32m"number"[39m
+            [33mvalue[39m=[32m"0.52"[39m
+          [36m/>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mpoints[0m
+          [36m<input[39m
+            [33mstep[39m=[32m"any"[39m
+            [33mtype[39m=[32m"number"[39m
+            [33mvalue[39m=[32m"3"[39m
+          [36m/>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mSource / justification[0m
+          [36m<input[39m
+            [33mvalue[39m=[32m""[39m
+          [36m/>[39m
+        [36m</label>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mdisabled[39m=[32m""[39m
+      [36m>[39m
+        [0mRun assumed interval[0m
+      [36m</button>[39m
+      [36m<details>[39m
+        [36m<summary>[39m
+          [0mCurrent process diagnostics (existing workspace state)[0m
+        [36m</summary>[39m
+        [36m<pre>[39m
+          [0m{
+  "converged": true,
+  "material_residual": 2.5475732634561155e-14,
+  "energy_residual": 3.0284390726766237e-15,
+  "property_domain_valid": true,
+  "warnings": [
+    "Numerically verified MESH solution; not experimentally validated.",
+    "Ideal VLE and approximate pressure-independent caloric model; no statistical uncertainty quantified.",
+    "No direct HYSYS or independent full-column benchmark has been performed.",
+    "No hydraulics, holdups, pressure dynamics, heat losses or tray efficiency model."
+  ],
+  "benchmark_deviation": null,
+  "max_scaled_mesh_residual": 1.0547118733938987e-14,
+  "benzene_balance_kmol_h": -2.5475732634561155e-12,
+  "toluene_balance_kmol_h": 2.5437429940211587e-12,
+  "energy_balance_kJ_h": 1.4202669262886047e-8,
+  "temperature_min_K": 353.3111622329461,
+  "temperature_max_K": 383.5356926923912,
+  "flow_min_kmol_h": 50.00000000000006,
+  "flow_max_kmol_h": 193.01644799042205,
+  "function_evaluations": 104,
+  "termination_reason": "`gtol` termination condition is satisfied.",
+  "total_balance_kmol_h": 0,
+  "energy_relative_error": 3.0284390726766237e-15,
+  "condenser_material_kmol_h": -1.3358203432289883e-12,
+  "jacobian_evaluations": 89,
+  "residual_evaluations": 9539,
+  "termination_code": 1,
+  "iteration_count": null,
+  "iteration_count_note": "SciPy least_squares exposes evaluations, not accepted iterations"
+}[0m
+        [36m</pre>[39m
+      [36m</details>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   ✓ clears stale results when a solve fails 1ms
+   ✓ does not restore late results after editing specifications 0ms
+   ✓ rejects over-withdrawal and excessive kettle pressure 1ms
+ ✓ src/test/charts.test.tsx (2 tests) 216ms
+ ✓ src/test/dynamic.test.tsx (6 tests) 132ms
+ ✓ src/test/components.test.tsx (5 tests) 235ms
+ ✓ src/test/control.test.tsx (6 tests) 328ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/steady.test.tsx > shows real solved profiles and diagnostics without enabling dynamic controls
+TestingLibraryElementError: Unable to find an element with the text: NUMERICAL CHECKS PASSED. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mdata-testid[39m=[32m"Temperature profile (دما)"[39m
+    [36m>[39m
+      [0m[{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],"y":[353.47057244993823,353.7416538185404,354.1928614384837,354.9179943283352,356.02100897084574,357.56863855464076,359.51665168185457,361.6681956743823,363.73643065565415,365.48245175366435,366.99780566827405,369.1419695941332,371.8308395684674,374.7457778214513,377.45556770353096,379.6422919993265,381.2157121137526,382.2571692069064,382.9090151704855,383.3028305350556],"type":"scatter","mode":"lines+markers","name":"Temperature","line":{"color":"#36d0ec","width":2},"marker":{"size":4}}][0m
+    [36m</div>[39m
+    [36m<div[39m
+      [33mdata-testid[39m=[32m"Composition profiles (ترکیب)"[39m
+    [36m>[39m
+      [0m[{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],"y":[0.9870637384164117,0.9736833931249074,0.9516733178174887,0.916970911495093,0.8657184717682707,0.7967853346731225,0.7146610115289701,0.629525044019027,0.5527564408859797,0.4915210838562741,0.4408469648661822,0.37280205878041306,0.29305271915373526,0.21295647327314376,0.1438417914846622,0.09147598693093238,0.05553649069247863,0.03250327702751765,0.01838120160433316,0.009956410664942803],"type":"scatter","mode":"lines+markers","name":"Liquid xB","line":{"color":"#36d0ec","width":2},"marker":{"size":4}},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],"y":[0.9949877634473159,0.9897078727181655,0.9808048606076653,0.966193009912896,0.9432352363779443,0.9094956583145721,0.8643994334386818,0.8110374806732529,0.7560583226295778,0.7067070398259557,0.6616095086981999,0.5940580608356435,0.5028663990010115,0.3954130932825771,0.28703647036681573,0.19330068054297506,0.12223579220011162,0.07347948782255487,0.04225207741412255,0.023117155090558415],"type":"scatter","mode":"lines+markers","name":"Vapor yB","line":{"color":"#b497f5","width":2},"marker":{"size":4}}][0m
+    [36m</div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"panel module"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"panel-heading"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0mValidation & Benchmark Center (اعتبارسنجی و مقایسه)[0m
+        [36m</h2>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"tag amber"[39m
+        [36m>[39m
+          [0mNOT TESTED[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<p>[39m
+        [0mCode verification ≠ solution verification ≠ physical validation. Every status below belongs to a specific evidence record. No application-wide accuracy percentage.[0m
+      [36m</p>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"metrics-list"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<span>[39m
+            [0mHYSYS reference[0m
+          [36m</span>[39m
+          [36m<strong>[39m
+            [0mNOT PERFORMED — REFERENCE DATA UNAVAILABLE[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div>[39m
+          [36m<span>[39m
+            [0mExperimental validation / operational qualification[0m
+          [36m</span>[39m
+          [36m<strong>[39m
+            [0mNOT ESTABLISHED[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"form-grid"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mDynamic horizon (s)[0m
+          [36m<input[39m
+            [33mmax[39m=[32m"120"[39m
+            [33mmin[39m=[32m"10"[39m
+            [33mtype[39m=[32m"number"[39m
+            [33mvalue[39m=[32m"30"[39m
+          [36m/>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [36m<input[39m
+            [33mtype[39m=[32m"checkbox"[39m
+          [36m/>[39m
+          [0mInclude actual manual/PID/MPC benchmark[0m
+        [36m</label>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mclass[39m=[32m"primary"[39m
+      [36m>[39m
+        [0mRun numerical verification (اجرای آزمون)[0m
+      [36m</button>[39m
+      [36m<p[39m
+        [33mrole[39m=[32m"status"[39m
+      [36m/>[39m
+      [36m<h3>[39m
+        [0mIndependent simulator / experimental import[0m
+      [36m</h3>[39m
+      [36m<p>[39m
+        [0mUse the strict exchange template. Configuration is SI; explicit units apply to reference outputs. Importing a file does not authenticate its source or establish model equivalence.[0m
+      [36m</p>[39m
+      [36m<a[39m
+        [33mdownload[39m=[32m""[39m
+        [33mhref[39m=[32m"/api/validation/benchmarks/template.csv"[39m
+      [36m>[39m
+        [0mDownload blank CSV template[0m
+      [36m</a>[39m
+      [36m<label[39m
+        [33mclass[39m=[32m"field"[39m
+      [36m>[39m
+        [0mBenchmark CSV / Excel[0m
+        [36m<input[39m
+          [33maccept[39m=[32m".csv,.xlsx"[39m
+          [33mtype[39m=[32m"file"[39m
+        [36m/>[39m
+      [36m</label>[39m
+      [36m<button[39m
+        [33mdisabled[39m=[32m""[39m
+      [36m>[39m
+        [0mCheck equivalence and compare[0m
+      [36m</button>[39m
+      [36m<h3>[39m
+        [0mScenario interval analysis (تحلیل بازه‌ای)[0m
+      [36m</h3>[39m
+      [36m<p>[39m
+        [0mSupply your assumption source. Scenario fractions are not probabilities. Fixed R and D policy; quality checks use xD≥.99, xB≤.01.[0m
+      [36m</p>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"form-grid"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mParameter[0m
+          [36m<select>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"feed_benzene_fraction"[39m
+            [36m>[39m
+              [0mFeed benzene fraction[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"feed_flow_kmol_h"[39m
+            [36m>[39m
+              [0mFeed flow (kmol/h)[0m
+            [36m</option>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"reflux_ratio"[39m
+            [36m>[39m
+              [0mReflux ratio[0m
+            [36m</option>[39m
+          [36m</select>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mlower[0m
+          [36m<input[39m
+            [33mstep[39m=[32m"any"[39m
+            [33mtype[39m=[32m"number"[39m
+            [33mvalue[39m=[32m"0.48"[39m
+          [36m/>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mupper[0m
+          [36m<input[39m
+            [33mstep[39m=[32m"any"[39m
+            [33mtype[39m=[32m"number"[39m
+            [33mvalue[39m=[32m"0.52"[39m
+          [36m/>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mpoints[0m
+          [36m<input[39m
+            [33mstep[39m=[32m"any"[39m
+            [33mtype[39m=[32m"number"[39m
+            [33mvalue[39m=[32m"3"[39m
+          [36m/>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"field"[39m
+        [36m>[39m
+          [0mSource / justification[0m
+          [36m<input[39m
+            [33mvalue[39m=[32m""[39m
+          [36m/>[39m
+        [36m</label>[39m
+      [36m</div>[39m
+      [36m<button[39m
+        [33mdisabled[39m=[32m""[39m
+      [36m>[39m
+        [0mRun assumed interval[0m
+      [36m</button>[39m
+      [36m<details>[39m
+        [36m<summary>[39m
+          [0mCurrent process diagnostics (existing workspace state)[0m
+        [36m</summary>[39m
+        [36m<pre>[39m
+          [0m{
+  "converged": true,
+  "material_residual": 2.5475732634561155e-14,
+  "energy_residual": 3.0284390726766237e-15,
+  "property_domain_valid": true,
+  "warnings": [
+    "Numerically verified MESH solution; not experimentally validated.",
+    "Ideal VLE and approximate pressure-independent caloric model; no statistical uncertainty quantified.",
+    "No direct HYSYS or independent full-column benchmark has been performed.",
+    "No hydraulics, holdups, pressure dynamics, heat losses or tray efficiency model."
+  ],
+  "benchmark_deviation": null,
+  "max_scaled_mesh_residual": 1.0547118733938987e-14,
+  "benzene_balance_kmol_h": -2.5475732634561155e-12,
+  "toluene_balance_kmol_h": 2.5437429940211587e-12,
+  "energy_balance_kJ_h": 1.4202669262886047e-8,
+  "temperature_min_K": 353.3111622329461,
+  "temperature_max_K": 383.5356926923912,
+  "flow_min_kmol_h": 50.00000000000006,
+  "flow_max_kmol_h": 193.01644799042205,
+  "function_evaluations": 104,
+  "termination_reason": "`gtol` termination condition is satisfied.",
+  "total_balance_kmol_h": 0,
+  "energy_relative_error": 3.0284390726766237e-15,
+  "condenser_material_kmol_h": -1.3358203432289883e-12,
+  "jacobian_evaluations": 89,
+  "residual_evaluations": 9539,
+  "termination_code": 1,
+  "iteration_count": null,
+  "iteration_count_note": "SciPy least_squares exposes evaluations, not accepted iterations"
+}[0m
+        [36m</pre>[39m
+      [36m</details>[39m
+    [36m</section>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/.pnpm/@testing-library+dom@10.4.2/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/test/steady.test.tsx:22:16
+     20|  render(<><Profiles/><Validation/></>);
+     21|  expect(screen.getByTestId('Temperature profile (دما)')).toHaveTextCon…
+     22|  expect(screen.getByText('NUMERICAL CHECKS PASSED')).toBeInTheDocument…
+       |                ^
+     23| });
+     24| it('clears stale results when a solve fails',async()=>{
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 6 passed (7)
+      Tests  1 failed | 39 passed (40)
+   Start at  16:24:59
+   Duration  1.41s (transform 490ms, setup 1.26s, collect 1.86s, tests 1.13s, environment 2.57s, prepare 432ms)
+
+
+EXIT: 1

@@ -1,0 +1,39 @@
+{
+  "steady": {
+    "feed": {
+      "flow_kmol_h": 100.0,
+      "benzene_fraction": 0.5,
+      "condition": "saturated-liquid",
+      "temperature_K": null
+    },
+    "column": {
+      "trays": 20,
+      "feed_stage": 10
+    },
+    "pressure": {
+      "top_kPa": 101.325,
+      "drop_per_stage_kPa": 0.0
+    },
+    "operating": {
+      "reflux_ratio": 2.0,
+      "distillate_kmol_h": 50.0
+    },
+    "thermodynamic_model": "ideal-raoult-column-v2"
+  },
+  "algorithm": "slsqp",
+  "lower": [
+    1.2,
+    48.0
+  ],
+  "upper": [
+    3.0,
+    52.0
+  ],
+  "minimum_distillate": 0.99,
+  "maximum_bottoms_benzene": 0.01,
+  "minimum_recovery": 0.98,
+  "maximum_duty_kW": 3000.0,
+  "maximum_internal_flow_kmol_h": 500.0,
+  "budget": 48,
+  "seed": 42
+}

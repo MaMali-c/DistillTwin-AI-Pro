@@ -1,0 +1,61 @@
+COMMAND: /Users/alishamshiri/Documents/Codex/2026-11-18/new-chat-2/distilltwin-phase1/.venv/bin/python -m pytest tests -q
+.....................................................................................................                      [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/fastapi/testclient.py:1
+  /Users/alishamshiri/Documents/Codex/2026-11-18/new-chat-2/distilltwin-phase1/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+101 passed, 1 warning, 22 subtests passed in 380.63s (0:06:20)
+
+EXIT: 0
+COMMAND: /Users/alishamshiri/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node node_modules/typescript/bin/tsc -b
+
+EXIT: 0
+COMMAND: /Users/alishamshiri/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node node_modules/vitest/vitest.mjs run
+
+ RUN  v3.2.7 /Users/alishamshiri/Documents/Codex/2026-11-18/new-chat-2/distilltwin-phase1/frontend
+
+ ✓ src/optimization.test.tsx (4 tests) 168ms
+ ✓ src/test/steady.test.tsx (5 tests) 42ms
+ ✓ src/test/charts.test.tsx (2 tests) 224ms
+ ✓ src/test/validation.test.tsx (4 tests) 237ms
+ ✓ src/test/dynamic.test.tsx (6 tests) 166ms
+ ✓ src/test/components.test.tsx (5 tests) 305ms
+ ✓ src/test/control.test.tsx (6 tests) 431ms
+ ✓ src/test/workspace.test.ts (12 tests) 6ms
+
+ Test Files  8 passed (8)
+      Tests  44 passed (44)
+   Start at  16:34:11
+   Duration  1.63s (transform 585ms, setup 1.25s, collect 1.94s, tests 1.58s, environment 2.67s, prepare 473ms)
+
+
+EXIT: 0
+COMMAND: /Users/alishamshiri/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node node_modules/vite/bin/vite.js build
+vite v6.4.6 building for production...
+transforming...
+node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 2259 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                            0.53 kB │ gzip:     0.35 kB
+dist/assets/helvetiker_regular.typeface-B9JafPRX.json     63.18 kB │ gzip:    22.12 kB
+dist/assets/index-cjvswP1o.css                            21.40 kB │ gzip:     5.86 kB
+dist/assets/index-CWnBVxi2.js                            448.84 kB │ gzip:   137.90 kB
+dist/assets/DigitalTwin-BjziwKAz.js                      919.25 kB │ gzip:   249.49 kB
+dist/assets/plotly.min-FL6zEEJ9.js                     4,843.38 kB │ gzip: 1,468.87 kB
+✓ built in 13.10s
+
+EXIT: 0

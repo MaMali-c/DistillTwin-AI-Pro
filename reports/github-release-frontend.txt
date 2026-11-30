@@ -1,0 +1,20 @@
+
+ RUN  v3.2.7 /Users/alishamshiri/Documents/Codex/2026-11-18/new-chat-2/distilltwin-phase1/frontend
+
+ ✓ src/test/charts.test.tsx (2 tests) 355ms
+ ✓ src/test/schematic.test.tsx (2 tests) 344ms
+ ✓ src/optimization.test.tsx (4 tests) 385ms
+   ✓ optimization workspace > renders a real MESH study response  317ms
+ ✓ src/test/dynamic.test.tsx (7 tests) 285ms
+ ✓ src/test/validation.test.tsx (4 tests) 548ms
+ ✓ src/test/components.test.tsx (5 tests) 347ms
+ ✓ src/test/control.test.tsx (6 tests) 652ms
+ ✓ src/test/workspace.test.ts (12 tests) 6ms
+ ✓ src/test/reliability.test.tsx (2 tests) 82ms
+ ✓ src/test/steady.test.tsx (5 tests) 39ms
+
+ Test Files  10 passed (10)
+      Tests  49 passed (49)
+   Start at  17:53:42
+   Duration  2.47s (transform 587ms, setup 1.85s, collect 2.80s, tests 3.04s, environment 4.38s, prepare 851ms)
+

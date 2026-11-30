@@ -1,0 +1,49 @@
+{
+  "status": "design assumptions, not solved operating results",
+  "feed_kmol_per_h": 100,
+  "feed_benzene_mole_fraction": 0.5,
+  "equilibrium_trays": 20,
+  "tray_numbering": "1 top, 20 bottom; condenser 0; kettle reboiler 21",
+  "top_pressure_kPa": 101.325,
+  "tray_pressure_drop_kPa": 0,
+  "feed_stage": 10,
+  "feed_condition": "saturated liquid at feed-stage pressure",
+  "reflux_ratio": 2,
+  "distillate_kmol_per_h": 50,
+  "condenser": "total, saturated liquid outlet, no subcooling",
+  "reboiler": "equilibrium kettle",
+  "tray_heat_loss_kW": 0,
+  "tray_liquid_holdup_kmol": 0.5,
+  "drum_liquid_holdup_kmol": 5,
+  "reboiler_liquid_holdup_kmol": 5,
+  "hydraulics": "not specified: dynamic gate blocked",
+  "initial_operating_state": null,
+  "sensitivity_cases": {
+    "feed_stage": [
+      8,
+      10,
+      12
+    ],
+    "reflux_ratio": [
+      1.5,
+      2,
+      3
+    ],
+    "distillate_kmol_per_h": [
+      45,
+      50,
+      55
+    ],
+    "tray_pressure_drop_kPa": [
+      0,
+      0.2,
+      0.5
+    ],
+    "holdup_multipliers": [
+      0.5,
+      1,
+      2
+    ]
+  }
+}
+

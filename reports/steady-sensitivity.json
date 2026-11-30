@@ -1,0 +1,218 @@
+[
+  {
+    "case": "reference",
+    "status": "accepted",
+    "input": {},
+    "products": {
+      "distillate_benzene": 0.9949877634473159,
+      "bottoms_toluene": 0.9949877634472649,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "duties": {
+      "reboiler_kW": 1302.7126554903296,
+      "condenser_kW": -1281.3134449917595
+    },
+    "diagnostics": {
+      "converged": true,
+      "material_residual": 2.5475732634561155e-14,
+      "energy_residual": 3.0284390726766237e-15,
+      "property_domain_valid": true,
+      "warnings": [
+        "Numerically verified MESH solution; not experimentally validated.",
+        "Ideal VLE and approximate pressure-independent caloric model; no statistical uncertainty quantified.",
+        "No direct HYSYS or independent full-column benchmark has been performed.",
+        "No hydraulics, holdups, pressure dynamics, heat losses or tray efficiency model."
+      ],
+      "benchmark_deviation": null,
+      "max_scaled_mesh_residual": 1.0547118733938987e-14,
+      "total_balance_kmol_h": 0.0,
+      "benzene_balance_kmol_h": -2.5475732634561155e-12,
+      "toluene_balance_kmol_h": 2.5437429940211587e-12,
+      "energy_balance_kJ_h": 1.4202669262886047e-08,
+      "energy_relative_error": 3.0284390726766237e-15,
+      "condenser_material_kmol_h": -1.3358203432289883e-12,
+      "temperature_min_K": 353.3111622329461,
+      "temperature_max_K": 383.5356926923912,
+      "flow_min_kmol_h": 50.00000000000006,
+      "flow_max_kmol_h": 193.01644799042205,
+      "function_evaluations": 104,
+      "jacobian_evaluations": 89,
+      "residual_evaluations": 9539,
+      "termination_reason": "`gtol` termination condition is satisfied.",
+      "termination_code": 1,
+      "iteration_count": null,
+      "iteration_count_note": "SciPy least_squares exposes evaluations, not accepted iterations"
+    }
+  },
+  {
+    "case": "feed_8",
+    "status": "accepted",
+    "input": {
+      "column": {
+        "feed_stage": 8
+      }
+    },
+    "products": {
+      "distillate_benzene": 0.9920881573028608,
+      "bottoms_toluene": 0.9920881573028459,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "duties": {
+      "reboiler_kW": 1303.1937060972396,
+      "condenser_kW": -1282.0592622171096
+    },
+    "diagnostics": {
+      "converged": true,
+      "material_residual": 7.429057369279236e-15,
+      "energy_residual": 9.92564320870281e-17,
+      "property_domain_valid": true,
+      "warnings": [
+        "Numerically verified MESH solution; not experimentally validated.",
+        "Ideal VLE and approximate pressure-independent caloric model; no statistical uncertainty quantified.",
+        "No direct HYSYS or independent full-column benchmark has been performed.",
+        "No hydraulics, holdups, pressure dynamics, heat losses or tray efficiency model."
+      ],
+      "benchmark_deviation": null,
+      "max_scaled_mesh_residual": 1.7763568394002505e-15,
+      "total_balance_kmol_h": 0.0,
+      "benzene_balance_kmol_h": -7.429057369279235e-13,
+      "toluene_balance_kmol_h": 7.389644451905042e-13,
+      "energy_balance_kJ_h": 4.656612873077393e-10,
+      "energy_relative_error": 9.92564320870281e-17,
+      "condenser_material_kmol_h": -4.547473508864641e-13,
+      "temperature_min_K": 353.369397900857,
+      "temperature_max_K": 383.3989685119922,
+      "flow_min_kmol_h": 50.00000000000002,
+      "flow_max_kmol_h": 194.34459970554417,
+      "function_evaluations": 84,
+      "jacobian_evaluations": 72,
+      "residual_evaluations": 7717,
+      "termination_reason": "`gtol` termination condition is satisfied.",
+      "termination_code": 1,
+      "iteration_count": null,
+      "iteration_count_note": "SciPy least_squares exposes evaluations, not accepted iterations"
+    }
+  },
+  {
+    "case": "reflux_3",
+    "status": "accepted",
+    "input": {
+      "operating": {
+        "reflux_ratio": 3
+      }
+    },
+    "products": {
+      "distillate_benzene": 0.9985820305725718,
+      "bottoms_toluene": 0.9985820305725693,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "duties": {
+      "reboiler_kW": 1728.9092579380806,
+      "condenser_kW": -1707.179177033244
+    },
+    "diagnostics": {
+      "converged": true,
+      "material_residual": 1.2079226507921704e-15,
+      "energy_residual": 1.3092828599030063e-16,
+      "property_domain_valid": true,
+      "warnings": [
+        "Numerically verified MESH solution; not experimentally validated.",
+        "Ideal VLE and approximate pressure-independent caloric model; no statistical uncertainty quantified.",
+        "No direct HYSYS or independent full-column benchmark has been performed.",
+        "No hydraulics, holdups, pressure dynamics, heat losses or tray efficiency model."
+      ],
+      "benchmark_deviation": null,
+      "max_scaled_mesh_residual": 2.220446049250313e-15,
+      "total_balance_kmol_h": 0.0,
+      "benzene_balance_kmol_h": -1.1689260670522117e-13,
+      "toluene_balance_kmol_h": 1.2079226507921703e-13,
+      "energy_balance_kJ_h": -8.149072527885437e-10,
+      "energy_relative_error": 1.3092828599030063e-16,
+      "condenser_material_kmol_h": -1.1368683772161603e-13,
+      "temperature_min_K": 353.23912919034495,
+      "temperature_max_K": 383.70579584037085,
+      "flow_min_kmol_h": 50.0,
+      "flow_max_kmol_h": 239.29735200377897,
+      "function_evaluations": 293,
+      "jacobian_evaluations": 248,
+      "residual_evaluations": 26582,
+      "termination_reason": "`gtol` termination condition is satisfied.",
+      "termination_code": 1,
+      "iteration_count": null,
+      "iteration_count_note": "SciPy least_squares exposes evaluations, not accepted iterations"
+    }
+  },
+  {
+    "case": "distillate_55",
+    "status": "accepted",
+    "input": {
+      "operating": {
+        "distillate_kmol_h": 55
+      }
+    },
+    "products": {
+      "distillate_benzene": 0.9086139563541177,
+      "bottoms_toluene": 0.9994170577661445,
+      "distillate_kmol_h": 55.0,
+      "bottoms_kmol_h": 45.0
+    },
+    "duties": {
+      "reboiler_kW": 1450.9361310140976,
+      "condenser_kW": -1432.443421200351
+    },
+    "diagnostics": {
+      "converged": true,
+      "material_residual": 2.8924779238437283e-16,
+      "energy_residual": 7.354840969701287e-16,
+      "property_domain_valid": true,
+      "warnings": [
+        "Numerically verified MESH solution; not experimentally validated.",
+        "Ideal VLE and approximate pressure-independent caloric model; no statistical uncertainty quantified.",
+        "No direct HYSYS or independent full-column benchmark has been performed.",
+        "No hydraulics, holdups, pressure dynamics, heat losses or tray efficiency model."
+      ],
+      "benchmark_deviation": null,
+      "max_scaled_mesh_residual": 1.862645149230957e-15,
+      "total_balance_kmol_h": 0.0,
+      "benzene_balance_kmol_h": 2.892477923843728e-14,
+      "toluene_balance_kmol_h": -2.842170943040401e-14,
+      "energy_balance_kJ_h": -3.841705620288849e-09,
+      "energy_relative_error": 7.354840969701287e-16,
+      "condenser_material_kmol_h": 2.842170943040401e-14,
+      "temperature_min_K": 355.0951937502681,
+      "temperature_max_K": 383.745413807466,
+      "flow_min_kmol_h": 45.0,
+      "flow_max_kmol_h": 202.40937042087373,
+      "function_evaluations": 111,
+      "jacobian_evaluations": 99,
+      "residual_evaluations": 10606,
+      "termination_reason": "`gtol` termination condition is satisfied.",
+      "termination_code": 1,
+      "iteration_count": null,
+      "iteration_count_note": "SciPy least_squares exposes evaluations, not accepted iterations"
+    }
+  },
+  {
+    "case": "drop_0.2",
+    "status": "rejected",
+    "input": {
+      "pressure": {
+        "drop_per_stage_kPa": 0.2
+      }
+    },
+    "reason": "No accepted MESH solution: residual, domain, or physical duty gate failed. This does not prove global infeasibility."
+  },
+  {
+    "case": "drop_0.5",
+    "status": "rejected",
+    "input": {
+      "pressure": {
+        "drop_per_stage_kPa": 0.5
+      }
+    },
+    "reason": "no root in supported temperature interval [308.52, 384.66] K"
+  }
+]

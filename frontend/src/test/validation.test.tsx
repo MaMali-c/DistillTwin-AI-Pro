@@ -1,0 +1,11 @@
+import {beforeEach,it,expect,vi} from 'vitest';
+import {render,screen,fireEvent,waitFor} from '@testing-library/react';
+import {readFileSync} from 'node:fs';
+import Validation,{evidenceSchema} from '../components/ValidationWorkspace';
+const {request}=vi.hoisted(()=>({request:vi.fn()}));vi.mock('../api',()=>({request}));
+vi.mock('../components/Chart',()=>({default:({title,data}:{title:string;data:unknown[]})=><div aria-label={title}>{data.length} calculated series</div>}));
+beforeEach(()=>{sessionStorage.clear();request.mockReset();});
+it('does not manufacture a benchmark or validation certificate',()=>{render(<Validation/>);expect(screen.getByText('NOT PERFORMED — REFERENCE DATA UNAVAILABLE')).toBeInTheDocument();expect(screen.getByRole('button',{name:'Check equivalence and compare'})).toBeDisabled();expect(screen.getByRole('button',{name:'Run assumed interval'})).toBeDisabled();});
+it('rejects misleading global status',()=>{expect(()=>evidenceSchema.parse({status:'100% accurate'})).toThrow();});
+it('renders actual independent residuals and dynamic studies',async()=>{const result=JSON.parse(readFileSync('../reports/validation/suite.json','utf8'));request.mockResolvedValueOnce({id:'evidence'}).mockResolvedValue({id:'evidence',status:'completed',result});render(<Validation/>);fireEvent.click(screen.getByRole('button',{name:/Run numerical verification/}));await waitFor(()=>expect(screen.getByText('mesh.independent')).toBeInTheDocument());expect(screen.getByLabelText('Independent scaled MESH residuals')).toHaveTextContent('1 calculated series');expect(screen.getByLabelText('Dynamic method / tolerance comparison')).toHaveTextContent('4 calculated series');});
+it('shows a failed backend request',async()=>{request.mockRejectedValue(new Error('No accepted solution'));render(<Validation/>);fireEvent.click(screen.getByRole('button',{name:/Run numerical verification/}));await waitFor(()=>expect(screen.getByRole('alert')).toHaveTextContent('No accepted solution'));});

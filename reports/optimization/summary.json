@@ -1,0 +1,59 @@
+[
+  {
+    "algorithm": "slsqp",
+    "search_evaluations": 48,
+    "verification_evaluations": 2,
+    "wall_seconds": 98.8536931660492,
+    "verified_points": 1,
+    "best": {
+      "reboiler_kW": 1177.8332839991454,
+      "condenser_kW": -1156.887998429691,
+      "specific_distillate_kWh_kmol": 23.556668174875217,
+      "specific_recovered_benzene_kWh_kmol": 23.794526395847676,
+      "recovery": 0.9900035532581023,
+      "distillate_benzene": 0.9900036581096243,
+      "bottoms_benzene": 0.009996445683489452
+    },
+    "savings_percent": 9.586102581016275,
+    "hold_energy_residual": 7.82055476951243e-16,
+    "hold_material_residual": 5.329070518200751e-16
+  },
+  {
+    "algorithm": "pareto",
+    "search_evaluations": 48,
+    "verification_evaluations": 6,
+    "wall_seconds": 205.01471791707445,
+    "verified_points": 5,
+    "best": {
+      "reboiler_kW": 1271.0634338974257,
+      "condenser_kW": -1249.7530565390487,
+      "specific_distillate_kWh_kmol": 25.254736220666466,
+      "specific_recovered_benzene_kWh_kmol": 25.509744023553566,
+      "recovery": 0.9965317039040705,
+      "distillate_benzene": 0.9900035138474285,
+      "bottoms_benzene": 0.0034913182265878806
+    },
+    "savings_percent": 2.42948600057864,
+    "hold_energy_residual": 5.245062202129805e-16,
+    "hold_material_residual": 2.5686120297266325e-16
+  },
+  {
+    "algorithm": "bayesian",
+    "search_evaluations": 48,
+    "verification_evaluations": 2,
+    "wall_seconds": 169.72519783303142,
+    "verified_points": 1,
+    "best": {
+      "reboiler_kW": 1183.4214376023483,
+      "condenser_kW": -1162.4432248203832,
+      "specific_distillate_kWh_kmol": 23.66818312092572,
+      "specific_recovered_benzene_kWh_kmol": 23.8985421930478,
+      "recovery": 0.9903712352351026,
+      "distillate_benzene": 0.9903609571554078,
+      "bottoms_benzene": 0.009628864694369077
+    },
+    "savings_percent": 9.157139710374661,
+    "hold_energy_residual": 9.209383831338415e-16,
+    "hold_material_residual": 3.559979047657769e-16
+  }
+]

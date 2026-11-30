@@ -1,0 +1,39 @@
+{
+  "tests": {
+    "python": 101,
+    "subtests": 22,
+    "frontend": 44,
+    "typescript": "passed",
+    "production_build": "passed"
+  },
+  "scientific_evidence": {
+    "VERIFIED": 16,
+    "VALIDATED": 0,
+    "BENCHMARKED": 0,
+    "INCONCLUSIVE": 6,
+    "FAILED": 0,
+    "NOT TESTED": 3
+  },
+  "mesh_max_scaled": 2.5448532170457838e-14,
+  "drift": {
+    "temperature_K": 5.059064278611913e-12,
+    "x_benzene": 1.9562129693895258e-13,
+    "liquid_holdup_kmol": 1.3322676295501878e-13
+  },
+  "optimization_savings_percent": 9.58610258101628,
+  "hysys": {
+    "status": "NOT PERFORMED \u2014 REFERENCE DATA UNAVAILABLE"
+  },
+  "experimental": {
+    "status": "NOT PERFORMED \u2014 REFERENCE DATA UNAVAILABLE"
+  },
+  "environment": {
+    "application_version": "0.7.0",
+    "source_sha256": "259b63628430b2dcccf7446a188a1ae4b88d1fbe65308dfb25872ac05275eaf5",
+    "python": "3.14.10 (v3.14.10:b703b2c5e70, Oct 25 2026, 14:17:53) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "platform": "macOS-26.0-arm64-arm-64bit-Mach-O",
+    "random_seed": null
+  }
+}

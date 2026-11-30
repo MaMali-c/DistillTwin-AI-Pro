@@ -1,0 +1,680 @@
+[
+  {
+    "scenario": "hold",
+    "elapsed_wall_s": 5.354560291976668,
+    "final_products": {
+      "distillate_benzene": 0.9949877634472679,
+      "bottoms_toluene": 0.994987763447264,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "final_diagnostics": {
+      "converged": true,
+      "property_domain_valid": true,
+      "benchmark_deviation": null,
+      "warnings": [
+        "Numerical conservation only; no experimental dynamic validation.",
+        "Illustrative inventories, linear hydraulics and constant molar volume; no plant calibration.",
+        "Fixed pressure, negligible vapor/metal energy storage, ideal saturated total condenser."
+      ],
+      "total_inventory_kmol": 19.999999999999893,
+      "benzene_inventory_kmol": 9.775856061032115,
+      "internal_energy_kJ": 228291.234880713,
+      "cumulative_total_error_kmol": -1.0658141036401503e-13,
+      "cumulative_benzene_error_kmol": -4.109690155804497e-15,
+      "cumulative_toluene_error_kmol": -1.0247172020821053e-13,
+      "cumulative_energy_error_kJ": -1.4983474023033809e-09,
+      "material_residual": 5.329070518200751e-15,
+      "energy_residual": 6.563315508308048e-15,
+      "max_algebraic_energy_residual": 6.77585548027914e-16,
+      "max_vle_residual": 3.681499549657019e-13,
+      "rhs_evaluations": 4620,
+      "rhs_wall_seconds": 5.147104331641458,
+      "initialization_max_rate_kmol_s": 1.0062074630291641e-14
+    },
+    "max_state_drift": 5.619948950652542e-13,
+    "max_temperature_drift_K": 1.3926637620897964e-11
+  },
+  {
+    "scenario": "feed_composition",
+    "elapsed_wall_s": 5.443307708017528,
+    "final_products": {
+      "distillate_benzene": 0.994486744211796,
+      "bottoms_toluene": 0.9963297391337111,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "final_diagnostics": {
+      "converged": true,
+      "property_domain_valid": true,
+      "benchmark_deviation": null,
+      "warnings": [
+        "Numerical conservation only; no experimental dynamic validation.",
+        "Illustrative inventories, linear hydraulics and constant molar volume; no plant calibration.",
+        "Fixed pressure, negligible vapor/metal energy storage, ideal saturated total condenser."
+      ],
+      "total_inventory_kmol": 19.999999999999993,
+      "benzene_inventory_kmol": 9.000005480885994,
+      "internal_energy_kJ": 233887.72669636592,
+      "cumulative_total_error_kmol": -7.105427357601002e-15,
+      "cumulative_benzene_error_kmol": 1.0103029524088925e-14,
+      "cumulative_toluene_error_kmol": -1.7208456881689926e-14,
+      "cumulative_energy_error_kJ": -0.002909661955957654,
+      "material_residual": 5.051514762044462e-16,
+      "energy_residual": 1.274539496655669e-08,
+      "max_algebraic_energy_residual": 7.86842844848122e-16,
+      "max_vle_residual": 6.24167384444263e-13,
+      "rhs_evaluations": 4664,
+      "rhs_wall_seconds": 5.238137992564589,
+      "initialization_max_rate_kmol_s": 1.0062074630291641e-14
+    },
+    "max_state_drift": 0.15242122857254453,
+    "max_temperature_drift_K": 4.968897279631506
+  },
+  {
+    "scenario": "feed_flow",
+    "elapsed_wall_s": 5.4270723750814795,
+    "final_products": {
+      "distillate_benzene": 0.9950144381175487,
+      "bottoms_toluene": 0.9918388445399061,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "final_diagnostics": {
+      "converged": true,
+      "property_domain_valid": true,
+      "benchmark_deviation": null,
+      "warnings": [
+        "Numerical conservation only; no experimental dynamic validation.",
+        "Illustrative inventories, linear hydraulics and constant molar volume; no plant calibration.",
+        "Fixed pressure, negligible vapor/metal energy storage, ideal saturated total condenser."
+      ],
+      "total_inventory_kmol": 20.77777777777778,
+      "benzene_inventory_kmol": 10.160848628590742,
+      "internal_energy_kJ": 236713.26373886922,
+      "cumulative_total_error_kmol": 8.881784197001252e-16,
+      "cumulative_benzene_error_kmol": 3.4416913763379853e-15,
+      "cumulative_toluene_error_kmol": -2.55351295663786e-15,
+      "cumulative_energy_error_kJ": -0.001371020223600583,
+      "material_residual": 1.7208456881689927e-16,
+      "energy_residual": 6.005575397219995e-09,
+      "max_algebraic_energy_residual": 3.6875876090066e-16,
+      "max_vle_residual": 5.402345237826012e-13,
+      "rhs_evaluations": 4676,
+      "rhs_wall_seconds": 5.2197770974598825,
+      "initialization_max_rate_kmol_s": 1.0062074630291641e-14
+    },
+    "max_state_drift": 0.09901450668621187,
+    "max_temperature_drift_K": 2.969688647894145
+  },
+  {
+    "scenario": "reflux",
+    "elapsed_wall_s": 5.4326383750885725,
+    "final_products": {
+      "distillate_benzene": 0.996255261454886,
+      "bottoms_toluene": 0.9933601739858242,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "final_diagnostics": {
+      "converged": true,
+      "property_domain_valid": true,
+      "benchmark_deviation": null,
+      "warnings": [
+        "Numerical conservation only; no experimental dynamic validation.",
+        "Illustrative inventories, linear hydraulics and constant molar volume; no plant calibration.",
+        "Fixed pressure, negligible vapor/metal energy storage, ideal saturated total condenser."
+      ],
+      "total_inventory_kmol": 19.999999999999982,
+      "benzene_inventory_kmol": 9.772700541009412,
+      "internal_energy_kJ": 228097.28471678254,
+      "cumulative_total_error_kmol": -1.7763568394002505e-14,
+      "cumulative_benzene_error_kmol": -5.429684479807406e-15,
+      "cumulative_toluene_error_kmol": -1.2333883914195098e-14,
+      "cumulative_energy_error_kJ": -0.002683814132545953,
+      "material_residual": 8.881784197001252e-16,
+      "energy_residual": 1.1756098012034054e-08,
+      "max_algebraic_energy_residual": 6.189761084637472e-16,
+      "max_vle_residual": 6.45483666517066e-13,
+      "rhs_evaluations": 4668,
+      "rhs_wall_seconds": 5.2298403130844235,
+      "initialization_max_rate_kmol_s": 1.0062074630291641e-14
+    },
+    "max_state_drift": 0.15363084851183517,
+    "max_temperature_drift_K": 2.69181933645757
+  },
+  {
+    "scenario": "duty",
+    "elapsed_wall_s": 5.491796209011227,
+    "final_products": {
+      "distillate_benzene": 0.9938209485462997,
+      "bottoms_toluene": 0.9973958920626494,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "final_diagnostics": {
+      "converged": true,
+      "property_domain_valid": true,
+      "benchmark_deviation": null,
+      "warnings": [
+        "Numerical conservation only; no experimental dynamic validation.",
+        "Illustrative inventories, linear hydraulics and constant molar volume; no plant calibration.",
+        "Fixed pressure, negligible vapor/metal energy storage, ideal saturated total condenser."
+      ],
+      "total_inventory_kmol": 19.99999999999999,
+      "benzene_inventory_kmol": 9.782184772490892,
+      "internal_energy_kJ": 228514.58086584153,
+      "cumulative_total_error_kmol": -1.0658141036401503e-14,
+      "cumulative_benzene_error_kmol": -4.314257284754319e-15,
+      "cumulative_toluene_error_kmol": -6.3438837516471835e-15,
+      "cumulative_energy_error_kJ": -0.0031659315274674277,
+      "material_residual": 5.329070518200751e-16,
+      "energy_residual": 1.3867950423596814e-08,
+      "max_algebraic_energy_residual": 6.449616713715452e-16,
+      "max_vle_residual": 3.3595348725157237e-13,
+      "rhs_evaluations": 4548,
+      "rhs_wall_seconds": 5.276730970246717,
+      "initialization_max_rate_kmol_s": 1.0062074630291641e-14
+    },
+    "max_state_drift": 0.11628027830678822,
+    "max_temperature_drift_K": 3.9400174740692364
+  },
+  {
+    "scenario": "tight",
+    "configuration": {
+      "steady": {
+        "feed": {
+          "flow_kmol_h": 100,
+          "benzene_fraction": 0.5,
+          "condition": "saturated-liquid",
+          "temperature_K": null
+        },
+        "column": {
+          "trays": 20,
+          "feed_stage": 10
+        },
+        "pressure": {
+          "top_kPa": 101.325,
+          "drop_per_stage_kPa": 0
+        },
+        "operating": {
+          "reflux_ratio": 2,
+          "distillate_kmol_h": 50
+        },
+        "thermodynamic_model": "ideal-raoult-column-v2"
+      },
+      "assumptions": {
+        "tray_holdup_kmol": 0.5,
+        "drum_holdup_kmol": 5,
+        "kettle_holdup_kmol": 5,
+        "hydraulic_time_s": 10,
+        "liquid_molar_volume_m3_kmol": 0.1,
+        "minimum_inventory_fraction": 0.1,
+        "maximum_inventory_factor": 3,
+        "maximum_flow_kmol_h": 5000,
+        "maximum_duty_kW": 10000
+      },
+      "integration": {
+        "method": "BDF",
+        "rtol": 1e-08,
+        "atol": 1e-10,
+        "max_step_s": 0.5,
+        "duration_s": 120,
+        "sample_interval_s": 5,
+        "speed": 5
+      },
+      "disturbances": [
+        {
+          "time_s": 20.0,
+          "variable": "feed_flow_kmol_h",
+          "value": 110.0
+        }
+      ]
+    },
+    "final_products": {
+      "distillate_benzene": 0.9949871498852993,
+      "bottoms_toluene": 0.9948045743979944,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "final_diagnostics": {
+      "converged": true,
+      "property_domain_valid": true,
+      "benchmark_deviation": null,
+      "warnings": [
+        "Numerical conservation only; no experimental dynamic validation.",
+        "Illustrative inventories, linear hydraulics and constant molar volume; no plant calibration.",
+        "Fixed pressure, negligible vapor/metal energy storage, ideal saturated total condenser."
+      ],
+      "total_inventory_kmol": 20.27777777777777,
+      "benzene_inventory_kmol": 9.91470304428415,
+      "internal_energy_kJ": 231258.42213217163,
+      "cumulative_total_error_kmol": -6.772360450213455e-15,
+      "cumulative_benzene_error_kmol": -1.0075273948473296e-14,
+      "cumulative_toluene_error_kmol": 3.3029134982598407e-15,
+      "cumulative_energy_error_kJ": -1.8868076961942037e-05,
+      "material_residual": 5.037636974236647e-16,
+      "energy_residual": 8.26491519562763e-11,
+      "max_algebraic_energy_residual": 6.415204298518093e-16,
+      "max_vle_residual": 4.0256686872908176e-13,
+      "rhs_evaluations": 2262,
+      "rhs_wall_seconds": 2.6436604043701664,
+      "initialization_max_rate_kmol_s": 1.0062074630291641e-14
+    }
+  },
+  {
+    "scenario": "radau",
+    "configuration": {
+      "steady": {
+        "feed": {
+          "flow_kmol_h": 100,
+          "benzene_fraction": 0.5,
+          "condition": "saturated-liquid",
+          "temperature_K": null
+        },
+        "column": {
+          "trays": 20,
+          "feed_stage": 10
+        },
+        "pressure": {
+          "top_kPa": 101.325,
+          "drop_per_stage_kPa": 0
+        },
+        "operating": {
+          "reflux_ratio": 2,
+          "distillate_kmol_h": 50
+        },
+        "thermodynamic_model": "ideal-raoult-column-v2"
+      },
+      "assumptions": {
+        "tray_holdup_kmol": 0.5,
+        "drum_holdup_kmol": 5,
+        "kettle_holdup_kmol": 5,
+        "hydraulic_time_s": 10,
+        "liquid_molar_volume_m3_kmol": 0.1,
+        "minimum_inventory_fraction": 0.1,
+        "maximum_inventory_factor": 3,
+        "maximum_flow_kmol_h": 5000,
+        "maximum_duty_kW": 10000
+      },
+      "integration": {
+        "method": "Radau",
+        "rtol": 1e-08,
+        "atol": 1e-10,
+        "max_step_s": 1.0,
+        "duration_s": 120,
+        "sample_interval_s": 5,
+        "speed": 5
+      },
+      "disturbances": [
+        {
+          "time_s": 20.0,
+          "variable": "feed_flow_kmol_h",
+          "value": 110.0
+        }
+      ]
+    },
+    "final_products": {
+      "distillate_benzene": 0.9949871498806937,
+      "bottoms_toluene": 0.9948045757166255,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "final_diagnostics": {
+      "converged": true,
+      "property_domain_valid": true,
+      "benchmark_deviation": null,
+      "warnings": [
+        "Numerical conservation only; no experimental dynamic validation.",
+        "Illustrative inventories, linear hydraulics and constant molar volume; no plant calibration.",
+        "Fixed pressure, negligible vapor/metal energy storage, ideal saturated total condenser."
+      ],
+      "total_inventory_kmol": 20.27777777777778,
+      "benzene_inventory_kmol": 9.914703045399568,
+      "internal_energy_kJ": 231258.4220894688,
+      "cumulative_total_error_kmol": 1.3322676295501878e-15,
+      "cumulative_benzene_error_kmol": -1.1657341758564144e-15,
+      "cumulative_toluene_error_kmol": 2.4980018054066022e-15,
+      "cumulative_energy_error_kJ": -9.967027203572343e-10,
+      "material_residual": 6.661338147750939e-17,
+      "energy_residual": 4.3659263610275325e-15,
+      "max_algebraic_energy_residual": 6.639311322942376e-16,
+      "max_vle_residual": 4.0234482412415673e-13,
+      "rhs_evaluations": 2682,
+      "rhs_wall_seconds": 3.0093873710138723,
+      "initialization_max_rate_kmol_s": 1.0062074630291641e-14
+    }
+  },
+  {
+    "scenario": "half_inventory",
+    "configuration": {
+      "steady": {
+        "feed": {
+          "flow_kmol_h": 100,
+          "benzene_fraction": 0.5,
+          "condition": "saturated-liquid",
+          "temperature_K": null
+        },
+        "column": {
+          "trays": 20,
+          "feed_stage": 10
+        },
+        "pressure": {
+          "top_kPa": 101.325,
+          "drop_per_stage_kPa": 0
+        },
+        "operating": {
+          "reflux_ratio": 2,
+          "distillate_kmol_h": 50
+        },
+        "thermodynamic_model": "ideal-raoult-column-v2"
+      },
+      "assumptions": {
+        "tray_holdup_kmol": 0.25,
+        "drum_holdup_kmol": 2.5,
+        "kettle_holdup_kmol": 2.5,
+        "hydraulic_time_s": 10,
+        "liquid_molar_volume_m3_kmol": 0.1,
+        "minimum_inventory_fraction": 0.1,
+        "maximum_inventory_factor": 3,
+        "maximum_flow_kmol_h": 5000,
+        "maximum_duty_kW": 10000
+      },
+      "integration": {
+        "method": "BDF",
+        "rtol": 1e-07,
+        "atol": 1e-09,
+        "max_step_s": 2,
+        "duration_s": 120,
+        "sample_interval_s": 5,
+        "speed": 5
+      },
+      "disturbances": [
+        {
+          "time_s": 20.0,
+          "variable": "feed_flow_kmol_h",
+          "value": 110.0
+        }
+      ]
+    },
+    "final_products": {
+      "distillate_benzene": 0.9949898460484751,
+      "bottoms_toluene": 0.9942812567953284,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "final_diagnostics": {
+      "converged": true,
+      "property_domain_valid": true,
+      "benchmark_deviation": null,
+      "warnings": [
+        "Numerical conservation only; no experimental dynamic validation.",
+        "Illustrative inventories, linear hydraulics and constant molar volume; no plant calibration.",
+        "Fixed pressure, negligible vapor/metal energy storage, ideal saturated total condenser."
+      ],
+      "total_inventory_kmol": 10.277777777777777,
+      "benzene_inventory_kmol": 5.02662329675868,
+      "internal_energy_kJ": 117118.63135288807,
+      "cumulative_total_error_kmol": -1.1657341758564144e-15,
+      "cumulative_benzene_error_kmol": 1.3322676295501878e-15,
+      "cumulative_toluene_error_kmol": -2.4980018054066022e-15,
+      "cumulative_energy_error_kJ": -0.00019931644203163845,
+      "material_residual": 1.3322676295501878e-16,
+      "energy_residual": 1.7461593927229422e-09,
+      "max_algebraic_energy_residual": 5.953056229786439e-16,
+      "max_vle_residual": 4.46975789714088e-13,
+      "rhs_evaluations": 1990,
+      "rhs_wall_seconds": 2.2491999595658854,
+      "initialization_max_rate_kmol_s": 1.0062074630291641e-14
+    }
+  },
+  {
+    "scenario": "double_inventory",
+    "configuration": {
+      "steady": {
+        "feed": {
+          "flow_kmol_h": 100,
+          "benzene_fraction": 0.5,
+          "condition": "saturated-liquid",
+          "temperature_K": null
+        },
+        "column": {
+          "trays": 20,
+          "feed_stage": 10
+        },
+        "pressure": {
+          "top_kPa": 101.325,
+          "drop_per_stage_kPa": 0
+        },
+        "operating": {
+          "reflux_ratio": 2,
+          "distillate_kmol_h": 50
+        },
+        "thermodynamic_model": "ideal-raoult-column-v2"
+      },
+      "assumptions": {
+        "tray_holdup_kmol": 1.0,
+        "drum_holdup_kmol": 10.0,
+        "kettle_holdup_kmol": 10.0,
+        "hydraulic_time_s": 10,
+        "liquid_molar_volume_m3_kmol": 0.1,
+        "minimum_inventory_fraction": 0.1,
+        "maximum_inventory_factor": 3,
+        "maximum_flow_kmol_h": 5000,
+        "maximum_duty_kW": 10000
+      },
+      "integration": {
+        "method": "BDF",
+        "rtol": 1e-07,
+        "atol": 1e-09,
+        "max_step_s": 2,
+        "duration_s": 120,
+        "sample_interval_s": 5,
+        "speed": 5
+      },
+      "disturbances": [
+        {
+          "time_s": 20.0,
+          "variable": "feed_flow_kmol_h",
+          "value": 110.0
+        }
+      ]
+    },
+    "final_products": {
+      "distillate_benzene": 0.9949875557068611,
+      "bottoms_toluene": 0.9949434522953308,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "final_diagnostics": {
+      "converged": true,
+      "property_domain_valid": true,
+      "benchmark_deviation": null,
+      "warnings": [
+        "Numerical conservation only; no experimental dynamic validation.",
+        "Illustrative inventories, linear hydraulics and constant molar volume; no plant calibration.",
+        "Fixed pressure, negligible vapor/metal energy storage, ideal saturated total condenser."
+      ],
+      "total_inventory_kmol": 40.277777777777786,
+      "benzene_inventory_kmol": 19.690591913514208,
+      "internal_energy_kJ": 459548.1578179237,
+      "cumulative_total_error_kmol": 7.882583474838611e-15,
+      "cumulative_benzene_error_kmol": 1.8318679906315083e-15,
+      "cumulative_toluene_error_kmol": 6.050715484207103e-15,
+      "cumulative_energy_error_kJ": -0.00029358375862320596,
+      "material_residual": 1.9706458687096528e-16,
+      "energy_residual": 6.430026951683215e-10,
+      "max_algebraic_energy_residual": 5.6506787704957e-16,
+      "max_vle_residual": 3.821387650759789e-13,
+      "rhs_evaluations": 1918,
+      "rhs_wall_seconds": 2.1460272503318265,
+      "initialization_max_rate_kmol_s": 1.0062074630291641e-14
+    }
+  },
+  {
+    "scenario": "hydraulics_5s",
+    "configuration": {
+      "steady": {
+        "feed": {
+          "flow_kmol_h": 100,
+          "benzene_fraction": 0.5,
+          "condition": "saturated-liquid",
+          "temperature_K": null
+        },
+        "column": {
+          "trays": 20,
+          "feed_stage": 10
+        },
+        "pressure": {
+          "top_kPa": 101.325,
+          "drop_per_stage_kPa": 0
+        },
+        "operating": {
+          "reflux_ratio": 2,
+          "distillate_kmol_h": 50
+        },
+        "thermodynamic_model": "ideal-raoult-column-v2"
+      },
+      "assumptions": {
+        "tray_holdup_kmol": 0.5,
+        "drum_holdup_kmol": 5,
+        "kettle_holdup_kmol": 5,
+        "hydraulic_time_s": 5.0,
+        "liquid_molar_volume_m3_kmol": 0.1,
+        "minimum_inventory_fraction": 0.1,
+        "maximum_inventory_factor": 3,
+        "maximum_flow_kmol_h": 5000,
+        "maximum_duty_kW": 10000
+      },
+      "integration": {
+        "method": "BDF",
+        "rtol": 1e-07,
+        "atol": 1e-09,
+        "max_step_s": 2,
+        "duration_s": 120,
+        "sample_interval_s": 5,
+        "speed": 5
+      },
+      "disturbances": [
+        {
+          "time_s": 20.0,
+          "variable": "feed_flow_kmol_h",
+          "value": 110.0
+        }
+      ]
+    },
+    "final_products": {
+      "distillate_benzene": 0.9949871771986196,
+      "bottoms_toluene": 0.9944211315776135,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "final_diagnostics": {
+      "converged": true,
+      "property_domain_valid": true,
+      "benchmark_deviation": null,
+      "warnings": [
+        "Numerical conservation only; no experimental dynamic validation.",
+        "Illustrative inventories, linear hydraulics and constant molar volume; no plant calibration.",
+        "Fixed pressure, negligible vapor/metal energy storage, ideal saturated total condenser."
+      ],
+      "total_inventory_kmol": 20.27777777777775,
+      "benzene_inventory_kmol": 9.914556779737511,
+      "internal_energy_kJ": 231265.22826070868,
+      "cumulative_total_error_kmol": -2.7644553313166398e-14,
+      "cumulative_benzene_error_kmol": 1.304512053934559e-15,
+      "cumulative_toluene_error_kmol": -2.8949065367100957e-14,
+      "cumulative_energy_error_kJ": -0.0002195525949932886,
+      "material_residual": 1.3822276656583198e-15,
+      "energy_residual": 9.617215269259425e-10,
+      "max_algebraic_energy_residual": 4.235646753971066e-16,
+      "max_vle_residual": 4.121147867408581e-13,
+      "rhs_evaluations": 1949,
+      "rhs_wall_seconds": 2.275839885463938,
+      "initialization_max_rate_kmol_s": 1.0062074630291641e-14
+    }
+  },
+  {
+    "scenario": "hydraulics_20s",
+    "configuration": {
+      "steady": {
+        "feed": {
+          "flow_kmol_h": 100,
+          "benzene_fraction": 0.5,
+          "condition": "saturated-liquid",
+          "temperature_K": null
+        },
+        "column": {
+          "trays": 20,
+          "feed_stage": 10
+        },
+        "pressure": {
+          "top_kPa": 101.325,
+          "drop_per_stage_kPa": 0
+        },
+        "operating": {
+          "reflux_ratio": 2,
+          "distillate_kmol_h": 50
+        },
+        "thermodynamic_model": "ideal-raoult-column-v2"
+      },
+      "assumptions": {
+        "tray_holdup_kmol": 0.5,
+        "drum_holdup_kmol": 5,
+        "kettle_holdup_kmol": 5,
+        "hydraulic_time_s": 20.0,
+        "liquid_molar_volume_m3_kmol": 0.1,
+        "minimum_inventory_fraction": 0.1,
+        "maximum_inventory_factor": 3,
+        "maximum_flow_kmol_h": 5000,
+        "maximum_duty_kW": 10000
+      },
+      "integration": {
+        "method": "BDF",
+        "rtol": 1e-07,
+        "atol": 1e-09,
+        "max_step_s": 2,
+        "duration_s": 120,
+        "sample_interval_s": 5,
+        "speed": 5
+      },
+      "disturbances": [
+        {
+          "time_s": 20.0,
+          "variable": "feed_flow_kmol_h",
+          "value": 110.0
+        }
+      ]
+    },
+    "final_products": {
+      "distillate_benzene": 0.9949873102827708,
+      "bottoms_toluene": 0.9949568041019701,
+      "distillate_kmol_h": 50,
+      "bottoms_kmol_h": 50
+    },
+    "final_diagnostics": {
+      "converged": true,
+      "property_domain_valid": true,
+      "benchmark_deviation": null,
+      "warnings": [
+        "Numerical conservation only; no experimental dynamic validation.",
+        "Illustrative inventories, linear hydraulics and constant molar volume; no plant calibration.",
+        "Fixed pressure, negligible vapor/metal energy storage, ideal saturated total condenser."
+      ],
+      "total_inventory_kmol": 20.277777777777775,
+      "benzene_inventory_kmol": 9.914738770366277,
+      "internal_energy_kJ": 231261.5937101264,
+      "cumulative_total_error_kmol": -2.886579864025407e-15,
+      "cumulative_benzene_error_kmol": -4.9404924595819466e-15,
+      "cumulative_toluene_error_kmol": 2.0539125955565396e-15,
+      "cumulative_energy_error_kJ": -0.00015849786157151602,
+      "material_residual": 2.4702462297909734e-16,
+      "energy_residual": 6.942792247557568e-10,
+      "max_algebraic_energy_residual": 5.048286175814929e-16,
+      "max_vle_residual": 3.9257486150745535e-13,
+      "rhs_evaluations": 1942,
+      "rhs_wall_seconds": 2.176645917352289,
+      "initialization_max_rate_kmol_s": 1.0062074630291641e-14
+    }
+  }
+]

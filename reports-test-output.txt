@@ -1,0 +1,35 @@
+test_bubble_equations_and_roundtrip_grid (test_thermo.ThermodynamicsTests.test_bubble_equations_and_roundtrip_grid) ... ok
+test_column_bottom_domain_blocker (test_thermo.ThermodynamicsTests.test_column_bottom_domain_blocker) ... ok
+test_dew_above_bubble (test_thermo.ThermodynamicsTests.test_dew_above_bubble) ... ok
+test_enthalpy_continuity_at_cp_knot (test_thermo.ThermodynamicsTests.test_enthalpy_continuity_at_cp_knot) ... ok
+test_enthalpy_cp_derivative (test_thermo.ThermodynamicsTests.test_enthalpy_cp_derivative) ... ok
+test_enthalpy_latent_identity (test_thermo.ThermodynamicsTests.test_enthalpy_latent_identity) ... ok
+test_independent_antoine_overlap (test_thermo.ThermodynamicsTests.test_independent_antoine_overlap) ... ok
+test_invalid_compositions (test_thermo.ThermodynamicsTests.test_invalid_compositions) ... ok
+test_invalid_phase (test_thermo.ThermodynamicsTests.test_invalid_phase) ... ok
+test_invalid_pressure (test_thermo.ThermodynamicsTests.test_invalid_pressure) ... ok
+test_invalid_temperature (test_thermo.ThermodynamicsTests.test_invalid_temperature) ... ok
+test_invalid_tolerance (test_thermo.ThermodynamicsTests.test_invalid_tolerance) ... ok
+test_latent_independent_benzene (test_thermo.ThermodynamicsTests.test_latent_independent_benzene) ... ok
+test_latent_independent_toluene (test_thermo.ThermodynamicsTests.test_latent_independent_toluene) ... ok
+test_latent_reference_benzene (test_thermo.ThermodynamicsTests.test_latent_reference_benzene) ... ok
+test_latent_reference_toluene (test_thermo.ThermodynamicsTests.test_latent_reference_toluene) ... ok
+test_liquid_cp_reference (test_thermo.ThermodynamicsTests.test_liquid_cp_reference) ... ok
+test_mixture_energy_extensivity (test_thermo.ThermodynamicsTests.test_mixture_energy_extensivity) ... ok
+test_normal_boiling_pressure_benzene (test_thermo.ThermodynamicsTests.test_normal_boiling_pressure_benzene) ... ok
+test_normal_boiling_pressure_toluene (test_thermo.ThermodynamicsTests.test_normal_boiling_pressure_toluene) ... ok
+test_positive_heat_capacity (test_thermo.ThermodynamicsTests.test_positive_heat_capacity) ... ok
+test_pressure_sensitivity (test_thermo.ThermodynamicsTests.test_pressure_sensitivity) ... ok
+test_pure_bubble_dew (test_thermo.ThermodynamicsTests.test_pure_bubble_dew) ... ok
+test_reference_state (test_thermo.ThermodynamicsTests.test_reference_state) ... ok
+test_reproducibility (test_thermo.ThermodynamicsTests.test_reproducibility) ... ok
+test_tolerance_sensitivity (test_thermo.ThermodynamicsTests.test_tolerance_sensitivity) ... ok
+test_unbracketed_root (test_thermo.ThermodynamicsTests.test_unbracketed_root) ... ok
+test_vapor_cp_independent_reference (test_thermo.ThermodynamicsTests.test_vapor_cp_independent_reference) ... ok
+test_vapor_pressure_extrapolation_rejected (test_thermo.ThermodynamicsTests.test_vapor_pressure_extrapolation_rejected) ... ok
+test_vapor_pressure_monotonic (test_thermo.ThermodynamicsTests.test_vapor_pressure_monotonic) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.004s
+
+OK

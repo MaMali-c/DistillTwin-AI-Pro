@@ -1,0 +1,6 @@
+HTTP create/poll/assessment/export workflow returned 200 on local FastAPI.
+The exported XLSX was independently opened with openpyxl: History and Assumptions sheets; verified MESH point and signed duties read correctly.
+Frontend test suite: 40 passed. Latest TypeScript and production Vite build passed.
+Native Chrome showed the Energy Optimization setup and controls. WebGL was unavailable; physical 3D rendering was not visually validated.
+Computer-use access became unavailable before end-to-end browser result interaction could be completed. Real result rendering is covered by the frontend integration test using an actual saved MESH study.
+Only an unrelated wallet-extension console error was observed during browser inspection. No claim is made that all browser configurations are error-free.

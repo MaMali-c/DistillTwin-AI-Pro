@@ -1,0 +1,2742 @@
+[
+  {
+    "scenario": "feed_composition",
+    "valid": true,
+    "runs": [
+      {
+        "mode": "manual",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "manual",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1650.0
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 1.1999189864461934,
+              "ISE": 0.008288910484105285,
+              "ITAE": 267.1987068073693,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 0.010472460898579783,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 2.6234161245139753,
+              "ISE": 0.049242268972284564,
+              "ITAE": 623.8028251474927,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.028511785707334703,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 0.028001824042699908,
+              "ISE": 8.109801761223398e-06,
+              "ITAE": 7.166039840720172,
+              "settling_time_s": null,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 0.0005010133916396597,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.11077775988508787,
+              "ISE": 9.338012522711322e-05,
+              "ITAE": 26.713499805982448,
+              "settling_time_s": null,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.0013419723226195668,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 0.0,
+          "reboiler_energy_kWh": 108.55938795752725,
+          "condenser_energy_magnitude_kWh": 106.69293145119924,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 8.770761894538737e-16,
+        "max_energy_residual": 6.543687991342753e-09
+      },
+      {
+        "mode": "pid",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "pid",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1650.0
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 1.0789782379339408,
+              "ISE": 0.006743362409870406,
+              "ITAE": 240.67319450846574,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 0.009891558106272846,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 2.191010891419667,
+              "ISE": 0.032845168275547204,
+              "ITAE": 514.8342498388314,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.02180863368237862,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 0.027729059822347857,
+              "ISE": 7.937665696119817e-06,
+              "ITAE": 7.094244653391411,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 0.0004947449499808076,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.11017188758041696,
+              "ISE": 9.224555474645633e-05,
+              "ITAE": 26.55987000103746,
+              "settling_time_s": null,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.0013319761665302465,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            0.18720604904692095,
+            0.39730239509894005,
+            0.058792808085598836,
+            1.4252929627307367
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 0.0,
+          "reboiler_energy_kWh": 108.52779307419094,
+          "condenser_energy_magnitude_kWh": 106.661944616402,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 6.13398221105399e-16,
+        "max_energy_residual": 6.41476262845165e-09
+      },
+      {
+        "mode": "mpc",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "mpc",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1650.0
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 1.4089140742183814,
+              "ISE": 0.007595436474428687,
+              "ITAE": 225.85374052383938,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.0029006636884707504,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 1.7181740078608865,
+              "ISE": 0.014391276934191366,
+              "ITAE": 224.40851297097407,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.003436089403708209,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 0.0025206201398345063,
+              "ISE": 3.6318392114878725e-08,
+              "ITAE": 0.5554307904030136,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -1.9230535634684465e-05,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.004933612627901485,
+              "ISE": 9.487240653588459e-08,
+              "ITAE": 0.7532161763459999,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -8.855858396383809e-06,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            10.26245644074561,
+            8.311510041814742,
+            3.404489635465069,
+            94.81533356099976
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 0.0,
+          "reboiler_energy_kWh": 105.59747689211109,
+          "condenser_energy_magnitude_kWh": 103.78736412467335,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 8.431623454985271e-16,
+        "max_energy_residual": 1.846187481046041e-09
+      }
+    ],
+    "elapsed_wall_s": 18.863461415981874
+  },
+  {
+    "scenario": "feed_flow",
+    "valid": true,
+    "runs": [
+      {
+        "mode": "manual",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "manual",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1650.0
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 0.15534457221129117,
+              "ISE": 0.0001144045267255933,
+              "ITAE": 25.883656519745532,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -1.4565669872013132e-05,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 41.167398827790294,
+              "ISE": 12.472376559452151,
+              "ITAE": 9857.857917658332,
+              "settling_time_s": null,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.4665253644997458,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 0.0011954525901194946,
+              "ISE": 1.7976065737623825e-08,
+              "ITAE": 0.3120980534285639,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -2.6674125691239503e-05,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.27946204844324446,
+              "ISE": 0.0005664143637342046,
+              "ITAE": 66.65899893025133,
+              "settling_time_s": null,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 0.0031489180560407837,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 0.0,
+          "reboiler_energy_kWh": 108.55938795752725,
+          "condenser_energy_magnitude_kWh": 106.77593702821558,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 1.1879386363489174e-15,
+        "max_energy_residual": 4.6721505551523314e-09
+      },
+      {
+        "mode": "pid",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "pid",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1650.0
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 0.5386334011515093,
+              "ISE": 0.001958356827594681,
+              "ITAE": 124.64625967044549,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.006592901271345042,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 31.593763935275362,
+              "ISE": 6.868116447896214,
+              "ITAE": 7434.638819919799,
+              "settling_time_s": null,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.3118121675208707,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 0.0007665029352918462,
+              "ISE": 7.436354027028667e-09,
+              "ITAE": 0.19820848054067364,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -1.7756033479199296e-05,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.2770966995774912,
+              "ISE": 0.0005553164898541476,
+              "ITAE": 66.05016694178856,
+              "settling_time_s": null,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 0.0031041924828038026,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            0.11624088327027238,
+            5.688847961377974,
+            0.002286641839120307,
+            3.3262276738610126
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 0.0,
+          "reboiler_energy_kWh": 108.63907946820251,
+          "condenser_energy_magnitude_kWh": 106.85341383892415,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 8.271161533457416e-16,
+        "max_energy_residual": 4.402363803717385e-09
+      },
+      {
+        "mode": "mpc",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "mpc",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1650.0
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 1.0260110033966807,
+              "ISE": 0.0061527485174360875,
+              "ITAE": 134.02805677443155,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 0.0013982885648751164,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 2.0640971128179086,
+              "ISE": 0.026693921438833722,
+              "ITAE": 239.81074122809312,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 6.428797244684148e-05,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 0.0009683002840046862,
+              "ISE": 7.23310923669318e-09,
+              "ITAE": 0.09799873265608772,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 6.54569542235528e-07,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.0074596176853430896,
+              "ISE": 2.926423780677611e-07,
+              "ITAE": 1.0122909531355335,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 9.36696814357596e-06,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            4.05268104048271,
+            5.924558645817463,
+            11.885542033799908,
+            180.88496269887423
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 0.0,
+          "reboiler_energy_kWh": 113.35164836284793,
+          "condenser_energy_magnitude_kWh": 111.49069898326658,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 5.495603971894525e-16,
+        "max_energy_residual": 2.6930319743108564e-10
+      }
+    ],
+    "elapsed_wall_s": 19.350658040959388
+  },
+  {
+    "scenario": "setpoint",
+    "valid": true,
+    "runs": [
+      {
+        "mode": "manual",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "manual",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1650.0
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 1.974442831453871e-10,
+              "ISE": 1.7366192029599106e-22,
+              "ITAE": 3.953679605928073e-08,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 1.3136158827364852e-12,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 6.838751787086039e-11,
+              "ISE": 3.1340905366862986e-23,
+              "ITAE": 1.5967871469513284e-08,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -7.007727731433988e-13,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 0.05353144963335138,
+              "ISE": 1.0143773804749507e-05,
+              "ITAE": 8.49870979161257,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": 0.0,
+              "terminal_error": 0.0001894918571244686,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.05353144963672618,
+              "ISE": 1.0143773806050802e-05,
+              "ITAE": 8.498709791891914,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": 0.0,
+              "terminal_error": 0.00018949185712213712,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 0.0,
+          "reboiler_energy_kWh": 108.55938795752733,
+          "condenser_energy_magnitude_kWh": 106.77612041597072,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 4.263256414560601e-15,
+        "max_energy_residual": 5.18516598076532e-15
+      },
+      {
+        "mode": "pid",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "pid",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1650.0
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 0.0037698469938329815,
+              "ISE": 6.343984361430954e-08,
+              "ITAE": 0.752751800886764,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -2.2153744789754626e-05,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 0.13567281580538548,
+              "ISE": 7.778062686331031e-05,
+              "ITAE": 25.70593101022225,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 0.0005342076355514536,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 0.053488711922849985,
+              "ISE": 1.0127588108498151e-05,
+              "ITAE": 8.489019510754767,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": 0.0,
+              "terminal_error": 0.0001890613098216587,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.05247061296421329,
+              "ISE": 9.747265453035299e-06,
+              "ITAE": 8.27686520965239,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": 0.0,
+              "terminal_error": 0.0001826266667923626,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            0.00045184465457737133,
+            0.014138725594001755,
+            0.023168405272272707,
+            0.20358392697130512
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 0.0,
+          "reboiler_energy_kWh": 108.5747442055588,
+          "condenser_energy_magnitude_kWh": 106.79131005210377,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 4.840573912024987e-16,
+        "max_energy_residual": 1.3957871030960536e-12
+      },
+      {
+        "mode": "mpc",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "mpc",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1650.0
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 2.345913574181928,
+              "ISE": 0.03456190222502342,
+              "ITAE": 289.8775941071009,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 0.0003798325769661659,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 2.3444951309010342,
+              "ISE": 0.0274189407895677,
+              "ITAE": 350.1534845121567,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.002443808585939067,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 0.016872467217476095,
+              "ISE": 2.4348660235983494e-06,
+              "ITAE": 1.203580896143808,
+              "settling_time_s": 0.0,
+              "rise_time_s": 90.0,
+              "overshoot_percent": 3.3757787961393504,
+              "terminal_error": -8.568520913909694e-07,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.011816469632268678,
+              "ISE": 1.1041380134770012e-06,
+              "ITAE": 1.1234307064758364,
+              "settling_time_s": 0.0,
+              "rise_time_s": 140.0,
+              "overshoot_percent": 16.576741923354877,
+              "terminal_error": 3.873320812086689e-06,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            15.759993915046103,
+            7.421127221125246,
+            31.585505686073816,
+            229.05640448563327
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 0.0,
+          "reboiler_energy_kWh": 109.9064501962003,
+          "condenser_energy_magnitude_kWh": 108.11299295427868,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 9.645062526431047e-16,
+        "max_energy_residual": 9.723373348510918e-10
+      }
+    ],
+    "elapsed_wall_s": 22.17592962505296
+  },
+  {
+    "scenario": "duty_limit",
+    "valid": true,
+    "runs": [
+      {
+        "mode": "manual",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "manual",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1303.7126554903296
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 1.974442831453871e-10,
+              "ISE": 1.7366192029599106e-22,
+              "ITAE": 3.953679605928073e-08,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 1.3136158827364852e-12,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 6.838751787086039e-11,
+              "ISE": 3.1340905366862986e-23,
+              "ITAE": 1.5967871469513284e-08,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -7.007727731433988e-13,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 9.990896998601784e-12,
+              "ISE": 3.9185309612172913e-25,
+              "ITAE": 1.8507362309350128e-09,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 5.062616992290714e-14,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.565000000000005,
+              "ISE": 0.001130000000000021,
+              "ITAE": 89.70000000000894,
+              "settling_time_s": null,
+              "rise_time_s": null,
+              "overshoot_percent": 0.0,
+              "terminal_error": 0.002000000000001001,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 0.0,
+          "reboiler_energy_kWh": 108.55938795752733,
+          "condenser_energy_magnitude_kWh": 106.77612041597072,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 4.263256414560601e-15,
+        "max_energy_residual": 5.18516598076532e-15
+      },
+      {
+        "mode": "pid",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "pid",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1303.7126554903296
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 0.810321182483158,
+              "ISE": 0.002886323667135573,
+              "ITAE": 160.44631370781266,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.0046508563366840505,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 0.7728909005731821,
+              "ISE": 0.0026333196686916032,
+              "ITAE": 153.32265876570807,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 0.004481024136565814,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 0.0015679504191240534,
+              "ISE": 1.4441087529987029e-08,
+              "ITAE": 0.3511770725437874,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 1.4754293317764677e-05,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.5589614168027381,
+              "ISE": 0.0011060377002583364,
+              "ITAE": 88.39835423100126,
+              "settling_time_s": null,
+              "rise_time_s": null,
+              "overshoot_percent": 0.0,
+              "terminal_error": 0.0019514374023640313,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            0.09544873015705235,
+            0.09171828270208948,
+            0.0017652194576527336,
+            1.0
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 275.0,
+          "reboiler_energy_kWh": 108.63577684641655,
+          "condenser_energy_magnitude_kWh": 106.851089342792,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 5.955735985765584e-16,
+        "max_energy_residual": 1.5980624541011083e-10
+      },
+      {
+        "mode": "mpc",
+        "completed": true,
+        "failure": null,
+        "configuration": {
+          "mode": "mpc",
+          "sample_s": 5,
+          "setpoints": null,
+          "lower": [
+            10.0,
+            10.0,
+            50.0,
+            1000.0
+          ],
+          "upper": [
+            100.0,
+            100.0,
+            180.0,
+            1303.7126554903296
+          ],
+          "rate_per_s": [
+            0.5,
+            0.5,
+            0.5,
+            5.0
+          ],
+          "pid": [
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 15.0,
+              "ti_s": 480.0,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "direct",
+              "kind": "PI"
+            },
+            {
+              "kp": 117.80113498160846,
+              "ti_s": 6964.0035543275535,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            },
+            {
+              "kp": 1050.9592212994949,
+              "ti_s": 4688.846501231043,
+              "td_s": 0,
+              "filter_s": 2,
+              "action": "reverse",
+              "kind": "PI"
+            }
+          ],
+          "sensors": {
+            "noise_std": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delay_samples": 0,
+            "filter_s": 0,
+            "sample_every": 1,
+            "available": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "seed": 42
+          },
+          "mpc": {
+            "horizon": 24,
+            "moves": 4,
+            "weights": [
+              2.0,
+              2.0,
+              1.0,
+              1.0
+            ],
+            "move_penalties": [
+              0.1,
+              0.1,
+              0.2,
+              0.2
+            ],
+            "output_min": [
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "output_max": [
+              14.0,
+              14.0,
+              1.0,
+              1.0
+            ],
+            "validity_radius": 0.3
+          }
+        },
+        "tuning": {
+          "method": "Local linear step-response FOPDT fit, IMC PI; inventory integrating-process IMC",
+          "composition_fits": [
+            {
+              "cv": "distillate_benzene",
+              "mv": "reflux_flow_kmol_h",
+              "gain": 0.008281222193727775,
+              "tau_s": 6964.0035543275535,
+              "delay_s": 174.6297198199181,
+              "lambda_s": 6964.0035543275535,
+              "normalized_rmse": 0.005052627206597475
+            },
+            {
+              "cv": "bottoms_toluene",
+              "mv": "reboiler_kW",
+              "gain": 0.0009473184526901632,
+              "tau_s": 4688.846501231043,
+              "delay_s": 20.754915032196045,
+              "lambda_s": 4688.846501231043,
+              "normalized_rmse": 0.0016162407675399464
+            }
+          ],
+          "sensitivity_3600s": [
+            [
+              -0.0666666462660335,
+              1.2632462895427226e-07,
+              -0.05922762855575953,
+              0.006945282054921177
+            ],
+            [
+              -6.822211771569381e-12,
+              -0.0666667522101563,
+              0.0579274215182067,
+              -0.006794875928789888
+            ],
+            [
+              -1.1798605276876466e-12,
+              5.599121947368966e-08,
+              0.0031987672322861746,
+              -0.0003594869857927972
+            ],
+            [
+              8.317951776440956e-13,
+              -6.860611573820137e-08,
+              -0.004050669228069897,
+              0.0005069929657569282
+            ]
+          ],
+          "limitations": "Local model, ideal sensors. Nonlinear verification required; no global stability guarantee."
+        },
+        "metrics": {
+          "available": true,
+          "outputs": {
+            "drum_kmol": {
+              "IAE": 4.060130270617011,
+              "ISE": 0.06348223549738813,
+              "ITAE": 647.4225605805583,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.014436458256939844,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "kettle_kmol": {
+              "IAE": 0.4047801879057533,
+              "ISE": 0.0008558742847226742,
+              "ITAE": 65.45605387415739,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": -0.00017515709173299143,
+              "steady_state_error": null,
+              "settling_band": 0.05,
+              "error_unit": "kmol"
+            },
+            "distillate_benzene": {
+              "IAE": 0.011272157735833788,
+              "ISE": 5.352205868879172e-07,
+              "ITAE": 2.121725401296185,
+              "settling_time_s": 0.0,
+              "rise_time_s": null,
+              "overshoot_percent": null,
+              "terminal_error": 5.058269573465779e-05,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            },
+            "bottoms_toluene": {
+              "IAE": 0.5490354528025315,
+              "ISE": 0.001068042955981227,
+              "ITAE": 85.88950803863041,
+              "settling_time_s": null,
+              "rise_time_s": null,
+              "overshoot_percent": 0.0,
+              "terminal_error": 0.0018293970112830404,
+              "steady_state_error": null,
+              "settling_band": 0.0005,
+              "error_unit": "mol/mol"
+            }
+          },
+          "total_actuator_movement": [
+            3.298301726670978,
+            1.669527082107514,
+            8.369842617312898,
+            1.0000000092559276
+          ],
+          "output_violation_duration_s": 0.0,
+          "actuator_saturation_duration_s": 0.0,
+          "reboiler_energy_kWh": 108.63577684640775,
+          "condenser_energy_magnitude_kWh": 106.85030509471765,
+          "fallback_samples": 0,
+          "definitions": "Trapezoidal sampled errors; integrated physical RHS duties over retained history (kWh). Violation durations left-held between samples. Settling measured after last detected disturbance/setpoint event; requires 30 s remaining within fixed absolute band; finite-horizon only. ITAE time since retained start. MV movement units D/B/L kmol/h and QR kW."
+        },
+        "max_material_residual": 1.1348560979840273e-15,
+        "max_energy_residual": 6.212877785038487e-11
+      }
+    ],
+    "elapsed_wall_s": 19.81292354199104
+  }
+]
