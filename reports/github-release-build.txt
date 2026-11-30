@@ -1,0 +1,4 @@
+Publication check, 2026-11-30
+TypeScript tsc -b: exit 0
+Vite production build: exit 0; 2261 modules; 15.90 s
+Non-blocking third-party Zod PURE annotation warnings.

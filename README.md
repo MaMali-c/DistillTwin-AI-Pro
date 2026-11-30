@@ -155,7 +155,7 @@ These are **recorded local runs**, not a live CI badge or a claim of experimenta
 | Full backend suite, publication check | 108 tests + 22 subtests passed | [log](reports/github-release-python.txt) |
 | Frontend, publication check | 49 tests passed | [log](reports/github-release-frontend.txt) |
 | Targeted controller/session regression | 22 tests passed | [log](reports/workflow-backend.txt) |
-| TypeScript + production build | Passed | [log](reports/workflow-build.txt) |
+| TypeScript + production build | Passed | [log](reports/github-release-build.txt) |
 | Browser workflow | Solve, dynamic transport, PID/MPC activation and schematic selection exercised | [report](docs/WORKFLOW_COMPLETION_FA.md) |
 | Real 3D capture | Column rendering observed for this gallery; full camera/browser matrix remains open | [image provenance](docs/media/README.md) |
 | HYSYS / experimental column validation | **Not performed — independent data unavailable** | [exchange specification](docs/BENCHMARK_EXCHANGE.md) |
